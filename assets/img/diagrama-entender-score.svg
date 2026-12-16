@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="t5 d5">
+  <title id="t5">Diagrama educativo sobre como funciona o score de crédito de 0 a 1000</title>
+  <desc id="d5">Ilustração educativa da escala de 0 a 1000 do score de crédito e quatro fatores gerais considerados pelos birôs: pagamentos em dia, dívidas em aberto, tempo de histórico e consultas recentes. O diagrama destaca que o score não garante aprovação.</desc>
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1a30"/>
+      <stop offset="100%" stop-color="#16345e"/>
+    </linearGradient>
+    <linearGradient id="scaleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e35b5b"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#1fae6f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bg5)"/>
+
+  <text x="48" y="50" fill="#91b4ff" font-family="monospace" font-size="13" font-weight="700" letter-spacing="2">GUIA EDUCATIVO · SEM PREVISÃO DE APROVAÇÃO</text>
+  <text x="48" y="82" fill="#ffffff" font-family="sans-serif" font-size="25" font-weight="700">Escala de 0 a 1.000 e principais fatores observados</text>
+
+  <!-- Scale bar -->
+  <rect x="48" y="110" width="704" height="72" rx="12" fill="#0f2745" stroke="#2f6fed" stroke-width="1.4"/>
+  <rect x="74" y="132" width="652" height="16" rx="8" fill="url(#scaleGrad)"/>
+  <text x="74" y="168" fill="#f7caca" font-family="monospace" font-size="12">0 · Menor pontuação</text>
+  <text x="400" y="168" fill="#fbd38d" font-family="monospace" font-size="12" text-anchor="middle">500 · Faixa intermediária</text>
+  <text x="726" y="168" fill="#34d399" font-family="monospace" font-size="12" text-anchor="end">1.000 · Maior pontuação</text>
+
+  <!-- 4 Pillar cards -->
+  <rect x="48" y="204" width="164" height="142" rx="12" fill="#0f2745" stroke="#1fae6f" stroke-width="1.4"/>
+  <text x="64" y="232" fill="#34d399" font-family="monospace" font-size="11" font-weight="700">FATOR 1</text>
+  <text x="64" y="256" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">Pagamentos</text>
+  <text x="64" y="280" fill="#c4cedd" font-family="sans-serif" font-size="12">Histórico de contas</text>
+  <text x="64" y="298" fill="#c4cedd" font-family="sans-serif" font-size="12">pagas em dia e</text>
+  <text x="64" y="316" fill="#c4cedd" font-family="sans-serif" font-size="12">Cadastro Positivo</text>
+
+  <rect x="228" y="204" width="164" height="142" rx="12" fill="#0f2745" stroke="#2f6fed" stroke-width="1.4"/>
+  <text x="244" y="232" fill="#91b4ff" font-family="monospace" font-size="11" font-weight="700">FATOR 2</text>
+  <text x="244" y="256" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">Dívidas ativas</text>
+  <text x="244" y="280" fill="#c4cedd" font-family="sans-serif" font-size="12">Pendências em</text>
+  <text x="244" y="298" fill="#c4cedd" font-family="sans-serif" font-size="12">aberto ou registros</text>
+  <text x="244" y="316" fill="#c4cedd" font-family="sans-serif" font-size="12">de inadimplência</text>
+
+  <rect x="408" y="204" width="164" height="142" rx="12" fill="#0f2745" stroke="#2f6fed" stroke-width="1.4"/>
+  <text x="424" y="232" fill="#91b4ff" font-family="monospace" font-size="11" font-weight="700">FATOR 3</text>
+  <text x="424" y="256" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">Relacionamento</text>
+  <text x="424" y="280" fill="#c4cedd" font-family="sans-serif" font-size="12">Tempo de histórico</text>
+  <text x="424" y="298" fill="#c4cedd" font-family="sans-serif" font-size="12">no mercado e dados</text>
+  <text x="424" y="316" fill="#c4cedd" font-family="sans-serif" font-size="12">cadastrais válidos</text>
+
+  <rect x="588" y="204" width="164" height="142" rx="12" fill="#0f2745" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="604" y="232" fill="#fbd38d" font-family="monospace" font-size="11" font-weight="700">FATOR 4</text>
+  <text x="604" y="256" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">Busca por crédito</text>
+  <text x="604" y="280" fill="#c4cedd" font-family="sans-serif" font-size="12">Consultas feitas</text>
+  <text x="604" y="298" fill="#c4cedd" font-family="sans-serif" font-size="12">por credores (não</text>
+  <text x="604" y="316" fill="#c4cedd" font-family="sans-serif" font-size="12">a sua própria)</text>
+
+  <text x="48" y="388" fill="#9fb2cc" font-family="sans-serif" font-size="12">Diagrama ilustrativo. Cada birô adota modelo próprio e a decisão de crédito cabe exclusivamente a cada instituição.</text>
+</svg>

@@ -3,330 +3,209 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<!-- METADADOS DE SEO -->
-<title>Limpa Nome: Como Consultar CPF e Negociar Dívidas com Desconto — Guia do Nome Limpo</title>
-<meta name="description" content="Quer usar o Limpa Nome? Veja como consultar seu CPF grátis, negociar dívidas com até 90% de desconto e limpar seu nome em até 5 dias úteis.">
+<title>Como Consultar o CPF Grátis e Renegociar Dívidas com Segurança — Guia do Nome Limpo</title>
+<meta name="description" content="Guia educativo passo a passo para consultar seu CPF gratuitamente nos birôs oficiais e no Registrato do Banco Central, validar propostas e acompanhar a baixa da negativação.">
 <link rel="canonical" href="https://guiadonomelimpo.com.br/limpa-nome-guia-consultar-cpf-negociar-dividas.html">
-
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Como Consultar o CPF Grátis e Renegociar Dívidas com Segurança — Guia do Nome Limpo">
+<meta property="og:description" content="Veja como consultar pendências em canais oficiais gratuitos, conferir boletos ou PIX e acompanhar o prazo de 5 dias úteis da Súmula 548 do STJ a partir do pagamento integral e efetivo.">
+<meta property="og:url" content="https://guiadonomelimpo.com.br/limpa-nome-guia-consultar-cpf-negociar-dividas.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-
-<style>
-  /* ============ TOKENS ============ */
-  :root{
-    --navy-900:#0a1a30;
-    --navy-800:#0f2745;
-    --navy-700:#16345e;
-    --blue-500:#2f6fed;
-    --blue-400:#5b8fff;
-    --gray-600:#5b6b82;
-    --gray-300:#c4cedd;
-    --gray-100:#eef1f6;
-    --white:#ffffff;
-    --clean-green:#1fae6f;
-    --clean-green-soft:#e4f7ee;
-    --dirty-red:#e35b5b;
-
-    --font-display:'Space Grotesk', sans-serif;
-    --font-body:'Inter', sans-serif;
-    --font-mono:'JetBrains Mono', monospace;
-
-    --radius-sm:6px;
-    --radius-md:10px;
-    --radius-lg:18px;
-    --max-w:1180px;
-  }
-
-  *{box-sizing:border-box; margin:0; padding:0;}
-  html{scroll-behavior:smooth;}
-  body{
-    font-family:var(--font-body);
-    background:var(--gray-100);
-    color:var(--navy-900);
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:inherit; text-decoration:none;}
-  ul, ol{margin-left: 20px; margin-bottom: 20px;}
-  li{margin-bottom: 8px;}
-  button{font-family:inherit; cursor:pointer;}
-  .wrap{max-width:var(--max-w); margin:0 auto; padding:0 24px;}
-  
-  /* ============ BUTTONS ============ */
-  .btn {
-    display: inline-flex; align-items: center; justify-content: center;
-    padding: 10px 20px; font-weight: 600; font-size: 0.9rem;
-    border-radius: var(--radius-sm); transition: all 0.2s ease; border: 1px solid transparent;
-  }
-  .btn-primary { background: var(--blue-500); color: var(--white); }
-  .btn-primary:hover { background: var(--blue-400); }
-
-  /* ============ HEADER ============ */
-  header.site { background: var(--white); border-bottom: 1px solid var(--gray-300); position: sticky; top: 0; z-index: 100; }
-  .header-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 24px; }
-  .logo { display: flex; align-items: center; gap: 12px; font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: var(--navy-900); }
-  .logo small { display: block; font-family: var(--font-body); font-size: 0.7rem; font-weight: 400; color: var(--gray-600); }
-  nav.primary ul { display: flex; align-items: center; gap: 24px; list-style: none; margin: 0; }
-  nav.primary a { font-weight: 500; font-size: 0.9rem; color: var(--navy-900); }
-  nav.primary a:hover { color: var(--blue-500); }
-
-  /* Dropdown Styles */
-  .has-dropdown { position: relative; }
-  .dropdown-menu {
-    position: absolute; top: 100%; left: 50%; transform: translateX(-50%) translateY(15px);
-    background: var(--white); border: 1px solid var(--gray-300); border-top: 3px solid var(--blue-500);
-    border-radius: 0 0 var(--radius-sm) var(--radius-sm); box-shadow: 0 14px 30px rgba(10,26,48,0.12);
-    min-width: 240px; padding: 8px 0; opacity: 0; visibility: hidden; transition: all 0.25s ease;
-    display: flex; flex-direction: column; list-style: none; margin: 0;
-  }
-  @media (min-width: 721px) {
-    .has-dropdown:hover .dropdown-menu { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(4px); }
-  }
-  .dropdown-menu a { display: block; padding: 10px 20px; font-size: 0.88rem; color: var(--navy-800); }
-  .dropdown-menu a:hover { background: var(--gray-100); color: var(--blue-500); padding-left: 26px; }
-
-  /* ============ LAYOUT DO ARTIGO ============ */
-  .article-container {
-    display: grid;
-    grid-template-columns: 1fr 320px;
-    gap: 40px;
-    padding: 40px 0 64px;
-  }
-
-  .article-content {
-    background: var(--white);
-    padding: 40px;
-    border-radius: var(--radius-md);
-    border: 1px solid var(--gray-300);
-  }
-
-  .article-header { margin-bottom: 32px; border-bottom: 1px solid var(--gray-300); padding-bottom: 24px; }
-  .article-category { font-family: var(--font-mono); font-size: 0.75rem; color: var(--blue-500); font-weight: 600; text-transform: uppercase; margin-bottom: 8px; display: block; }
-  .article-title { font-family: var(--font-display); font-size: 2.2rem; line-height: 1.25; color: var(--navy-900); margin-bottom: 16px; }
-  .article-meta { font-family: var(--font-mono); font-size: 0.8rem; color: var(--gray-600); display: flex; gap: 16px; }
-
-  /* Estilização da Manchete e Texto do Artigo */
-  .article-body h2 { font-family: var(--font-display); font-size: 1.4rem; color: var(--navy-900); margin: 36px 0 16px; }
-  .article-body h3 { font-family: var(--font-display); font-size: 1.15rem; color: var(--navy-800); margin: 24px 0 12px; }
-  .article-body p { margin-bottom: 20px; color: #2d3748; font-size: 1.02rem; }
-  .article-body strong { color: var(--navy-900); }
-  
-  /* Imagem Principal */
-  .article-featured-img { width: 100%; height: auto; border-radius: var(--radius-md); margin-bottom: 24px; object-fit: cover; }
-
-  /* Blocos de Alerta / Destaques */
-  .callout-box {
-    background: var(--gray-100); border-left: 4px solid var(--blue-500);
-    padding: 20px; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; margin: 24px 0;
-  }
-  .callout-box.alert { background: #fff5f5; border-left-color: var(--dirty-red); }
-  .callout-box.success { background: var(--clean-green-soft); border-left-color: var(--clean-green); }
-
-  /* Estilização de Tabelas */
-  .custom-table { width: 100%; border-collapse: collapse; margin: 28px 0; font-size: 0.9rem; }
-  .custom-table th { background: var(--navy-900); color: var(--white); text-align: left; padding: 12px 16px; font-family: var(--font-mono); }
-  .custom-table td { padding: 12px 16px; border-bottom: 1px solid var(--gray-300); }
-  .custom-table tr:nth-child(even) { background: var(--gray-100); }
-
-  /* Sidebar */
-  .sidebar-block { background: var(--white); border: 1px solid var(--gray-300); border-radius: var(--radius-md); padding: 24px; margin-bottom: 24px; }
-  .sidebar-block h4 { font-family: var(--font-display); margin-bottom: 12px; font-size: 1.05rem; }
-
-  /* FOOTER */
-  footer.site { background: var(--navy-900); color: var(--gray-300); padding: 40px 0 20px; margin-top: 40px; }
-  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; margin-top: 20px; font-size: 0.8rem; display: flex; justify-content: space-between; }
-
-  @media(max-width: 850px){
-    .article-container { grid-template-columns: 1fr; }
-    .article-title { font-size: 1.7rem; }
-  }
-</style>
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
   <!-- ============ HEADER ============ -->
-  <header class="site">
+  <header class="site" id="topo">
     <div class="header-inner wrap">
       <a href="index.html" class="logo">
-        <svg width="32" height="32" viewBox="0 0 34 34" fill="none"><circle cx="17" cy="17" r="15.5" stroke="#2f6fed" stroke-width="2"/><path d="M9 17.5L14.2 22.5L25 11" stroke="#1fae6f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span>Guia do Nome Limpo<small>Crédito, dívidas &amp; renegociação</small></span>
+        <svg class="mark" viewBox="0 0 34 34" fill="none" aria-hidden="true"><circle cx="17" cy="17" r="15.5" stroke="#2f6fed" stroke-width="2"/><path d="M9 17.5L14.2 22.5L25 11" stroke="#1fae6f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Guia do Nome Limpo<small>Crédito, orçamento &amp; renegociação</small></span>
       </a>
 
-      <nav class="primary">
+      <nav class="primary" id="primaryNav" aria-label="Navegação principal">
         <ul>
-          <li><a href="index.html#renegociacao">Guias de Renegociação</a></li>
-          <li><a href="index.html#score">Entender Score</a></li>
-          <li><a href="index.html#calculadora">Calculadoras</a></li>
+          <li><a href="guias-de-renegociacao.html">Guias de Renegociação</a></li>
+          <li><a href="entender-score.html">Entender Score</a></li>
+          <li><a href="calculadoras.html">Calculadoras</a></li>
           <li class="has-dropdown">
-            <a href="#">Artigos ▾</a>
+            <button type="button" class="dropdown-toggle" aria-expanded="false">Artigos <span aria-hidden="true">▾</span></button>
             <ul class="dropdown-menu">
-              <li><a href="#">Renda Extra</a></li>
-              <li><a href="#">Carreira &amp; Cursos</a></li>
-              <li><a href="#">Organização Financeira</a></li>
-              <li><a href="#">Sobre o Guia</a></li>
+              <li><a href="todos-os-artigos.html">Todos os Artigos</a></li>
+              <li><a href="organizacao-financeira.html">Organização Financeira</a></li>
+              <li><a href="renda-extra.html">Renda Extra</a></li>
+              <li><a href="carreira-cursos.html">Carreira &amp; Cursos</a></li>
+              <li><a href="sobre.html">Sobre o Guia</a></li>
             </ul>
           </li>
         </ul>
       </nav>
 
-      <div>
-        <a href="https://www.serasa.com.br/limpa-nome-online/" target="_blank" rel="nofollow sponsored" class="btn btn-primary">Consultar Dívidas Grátis</a>
+      <div class="header-cta">
+        <a href="calculadoras.html" class="btn btn-primary">Simular Acordo</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="primaryNav">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
   </header>
 
   <!-- ============ ARTIGO PRINCIPAL ============ -->
-  <main class="wrap article-container">
-    
+  <main class="wrap article-container" id="conteudo-principal">
+
     <article class="article-content">
+      <nav class="breadcrumb" aria-label="Trilha de navegação">
+        <a href="index.html">Início</a>
+        <span aria-hidden="true">/</span>
+        <a href="guias-de-renegociacao.html">Guias de Renegociação</a>
+        <span aria-hidden="true">/</span>
+        <span>Consultar CPF e renegociar dívidas</span>
+      </nav>
+
       <header class="article-header">
         <span class="article-category">Renegociação &amp; Crédito</span>
-        <h1 class="article-title">Limpa Nome 2026: Guia Completo para Consultar CPF e Renegociar Dívidas</h1>
+        <h1 class="article-title">Como consultar o CPF grátis e renegociar dívidas com segurança em canais oficiais</h1>
         <div class="article-meta">
-          <span>Atualizado em 2026</span> • <span>7 min de leitura</span>
+          <span>Guia educativo</span>
+          <span aria-hidden="true">•</span>
+          <span>8 min de leitura</span>
+          <span aria-hidden="true">•</span>
+          <span>Fontes oficiais citadas</span>
         </div>
       </header>
 
-      <!-- Imagem Principal do Artigo -->
-      <img src="https://images.pexels.com/photos/7545311/pexels-photo-7545311.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Pessoa analisando contas e documentos para renegociar dívidas no Limpa Nome" class="article-featured-img">
+      <figure class="article-cover">
+        <img src="assets/img/capa-consultar-cpf-negociar.svg" alt="Diagrama educativo em quatro etapas: consultar CPF em birôs oficiais e no Registrato do Banco Central, avaliar o orçamento mensal, validar CNPJ e termos do acordo, e acompanhar a baixa em cinco dias úteis a partir do pagamento integral e efetivo" width="800" height="420">
+        <figcaption>Diagrama original do Guia do Nome Limpo resumindo o fluxo seguro de consulta e renegociação em canais oficiais.</figcaption>
+      </figure>
 
       <div class="article-body">
-        <p>Estar com restrições financeiras tira a paz de qualquer pessoa e trava o acesso a cartões, financiamentos e empréstimos. No entanto, usar o programa <strong>Limpa Nome</strong> é a forma mais rápida e segura de <strong>limpar nome rápido</strong> e recuperar sua liberdade financeira sem estourar o orçamento.</p>
+        <p>Descobrir exatamente quais pendências constam no seu CPF é o primeiro passo para organizar uma renegociação realista. No Brasil, consultar a própria situação em birôs de crédito e nos sistemas do Banco Central é <strong>gratuito</strong> e não exige intermediários.</p>
 
-        <p>O <strong>Limpa Nome</strong> é um serviço gratuito de renegociação de dívidas que permite <strong>consultar CPF grátis</strong> e quitar pendências financeiras com até 90% de desconto (ou mais em edições especiais). Neste guia atualizado para 2026, você verá o passo a passo completo para fechar acordos vantajosos com total segurança.</p>
+        <p>Este guia apresenta um roteiro objetivo para consultar seu CPF, entender a diferença entre cadastros de inadimplentes e o Registrato do Banco Central, verificar se a proposta cabe no seu orçamento e acompanhar o prazo de 5 dias úteis para exclusão do apontamento a partir do pagamento integral e efetivo. As condições de desconto e parcelamento variam conforme cada credor, o tipo de contrato e o tempo de atraso; não existe garantia de percentual mínimo de desconto.</p>
 
         <div class="callout-box success">
-          <strong>📌 Atalho Rápido — O que você vai ver neste guia:</strong>
-          <ul style="margin-top: 10px; margin-bottom: 0;">
-            <li>O que é e como funciona o ecossistema do Limpa Nome</li>
-            <li>Passo a passo para consultar seu CPF de graça e ver as ofertas</li>
-            <li>Estratégias para maximizar os descontos no Feirão Limpa Nome 2026</li>
-            <li>Lista de empresas parceiras e tipos de pendências negociáveis</li>
-            <li>Guia de segurança para evitar boletos e chaves PIX falsas</li>
-            <li>Prazos legais para a baixa da negativação e impacto no Score</li>
+          <strong>O que você vai ver neste guia:</strong>
+          <ul style="margin-top:10px; margin-bottom:0;">
+            <li><a href="#onde-consultar">Onde consultar pendências no CPF gratuitamente</a></li>
+            <li><a href="#passo-a-passo">Passo a passo para analisar e formalizar uma proposta</a></li>
+            <li><a href="#seguranca-pagamento">Cuidados antes de pagar boleto ou PIX</a></li>
+            <li><a href="#prazo-baixa">Prazo de baixa da negativação e Súmula 548 do STJ</a></li>
+            <li><a href="#caducada-scr">Diferença entre prazo de 5 anos no CDC e Registrato (SCR)</a></li>
           </ul>
         </div>
 
-        <h2>O que é e como funciona o Limpa Nome?</h2>
-        <p>O <strong>Limpa Nome</strong> atua como uma plataforma digital centralizada de negociação entre consumidores inadimplentes e empresas credoras. Ele reúne bancos, operadoras de cartão de crédito, varejistas, utilities e instituições de ensino em um único ambiente.</p>
+        <h2 id="onde-consultar">1. Onde consultar pendências no CPF gratuitamente</h2>
+        <p>Uma dívida pode aparecer em um birô de crédito e não aparecer em outro, porque cada empresa escolhe em quais cadastros registra suas cobranças. Além disso, empréstimos e financiamentos bancários constam no relatório do Banco Central. Por isso, vale consultar mais de uma fonte oficial:</p>
+        <ul>
+          <li><strong>Birôs de proteção ao crédito:</strong> Serasa (<a href="https://www.serasa.com.br" target="_blank" rel="noopener noreferrer">serasa.com.br</a>), SPC Brasil (<a href="https://www.spcbrasil.org.br" target="_blank" rel="noopener noreferrer">spcbrasil.org.br</a>) e Consumidor Positivo / Boa Vista (<a href="https://www.consumidorpositivo.com.br" target="_blank" rel="noopener noreferrer">consumidorpositivo.com.br</a>). Consultar o próprio CPF nos canais oficiais é gratuito e, segundo os próprios birôs, não reduz a pontuação do score.</li>
+          <li><strong>Registrato — Relatório de Empréstimos e Financiamentos (SCR) do Banco Central:</strong> disponível gratuitamente em <a href="https://www.bcb.gov.br/meubc/relatorioemprestimofinanciamento/" target="_blank" rel="noopener noreferrer">bcb.gov.br/meubc/relatorioemprestimofinanciamento</a> mediante login com conta Gov.br (nível prata ou ouro com verificação em duas etapas). O relatório apresenta operações de crédito informadas pelas instituições financeiras ao <a href="https://www.bcb.gov.br/estabilidadefinanceira/scr/" target="_blank" rel="noopener noreferrer">Sistema de Informações de Créditos (SCR)</a>, de acordo com os critérios de risco agregado por instituição definidos pelo Banco Central, incluindo valores a vencer, vencidos ou em prejuízo.</li>
+          <li><strong>Canais oficiais do próprio credor:</strong> aplicativo ou central legítima do banco, operadora, concessionária ou loja em que o contrato foi firmado.</li>
+        </ul>
 
-        <p>A plataforma realiza uma varredura automática no seu registro e apresenta propostas de acordo pré-aprovadas pelos próprios credores. Com isso, você não precisa ligar para cada empresa individualmente para pechinchar condições.</p>
-
-        <p>A grande vantagem do sistema é a transparência: você visualiza os valores originais, os abatimentos oferecidos e as opções de parcelamento ou quitação à vista com <strong>desconto no PIX</strong> antes de assinar qualquer contrato.</p>
-
-        <h2>Como consultar o CPF no Limpa Nome (Passo a Passo)</h2>
-        <p>Para <strong>consultar CPF grátis</strong> e encontrar as melhores opções de acordo, siga o fluxo operacional abaixo:</p>
-
+        <h2 id="passo-a-passo">2. Passo a passo para analisar e formalizar uma proposta</h2>
         <ol>
-          <li><strong>Acesse a plataforma oficial:</strong> Entre no site oficial do Serasa Limpa Nome ou baixe o aplicativo oficial.</li>
-          <li><strong>Faça o login seguro:</strong> Digite seu CPF e insira sua senha. Se for o primeiro acesso, crie uma conta e valide seus dados.</li>
-          <li><strong>Analise as pendências:</strong> No painel inicial, confira todas as dívidas vinculadas ao seu nome e as ofertas ativas.</li>
-          <li><strong>Simule as condições:</strong> Clique na dívida e altere o número de parcelas ou selecione o pagamento à vista para calcular a melhor margem de abatimento.</li>
-          <li><strong>Escolha a forma de pagamento:</strong> Selecione o pagamento via <strong>desconto no PIX</strong> para compensação mais rápida ou boleto bancário.</li>
-          <li><strong>Confirme e guarde o comprovante:</strong> Finalize o acordo e faça o download imediato do termo de negociação e do comprovante de pagamento.</li>
+          <li><strong>Liste todas as pendências confirmadas:</strong> anote credor, contrato, data aproximada do vencimento e se a conta está ou não negativada.</li>
+          <li><strong>Calcule quanto cabe no seu mês antes de negociar:</strong> some renda líquida e despesas essenciais para descobrir sua margem real. Veja nosso guia de <a href="organizar-orcamento-antes-de-aceitar-proposta.html">organização do orçamento antes do acordo</a> e teste na <a href="calculadoras.html#margem-mensal">calculadora de margem mensal</a>.</li>
+          <li><strong>Compare a proposta à vista com a parcelada:</strong> avalie sempre o desembolso total (entrada + soma de todas as parcelas), e não apenas o valor da parcela isolada. Você pode conferir no <a href="calculadoras.html#comparador-parcelamento">comparador à vista versus parcelado</a>.</li>
+          <li><strong>Leia os termos escritos do acordo:</strong> confirme se o acordo abrange a dívida integral daquele contrato, quando ocorre a exclusão do apontamento (especialmente em acordos parcelados) e quais são as consequências em caso de atraso.</li>
+          <li><strong>Valide o documento de pagamento e guarde os comprovantes:</strong> salve o termo do acordo e o recibo bancário em PDF ou foto legível.</li>
         </ol>
 
-        <h2>Feirão Limpa Nome 2026: Quando acontece e como aproveitar?</h2>
-        <p>O <strong>Feirão Limpa Nome</strong> é um evento nacional mutirão de renegociação que ocorre em edições especiais ao longo do ano, com foco tradicional nos meses de março e novembro.</p>
-
-        <p>Durante o evento, as instituições credoras liberam condições de exceção para zerar seus estoques de inadimplência. Nessas datas, os abatimentos para quitação em parcela única costumam ultrapassar a marca de 90%.</p>
-
-        <p><strong>Para aproveitar as melhores oportunidades no Feirão:</strong></p>
-        <ul>
-          <li>Priorize sempre a quitação à vista utilizando reservas ou parte do 13º salário.</li>
-          <li>Monitore a plataforma logo nos primeiros dias do evento, quando as melhores propostas são liberadas.</li>
-          <li>Nunca feche um parcelamento longo se a parcela comprometer mais de 15% do seu orçamento livre, evitando um <strong>acordo quebrado</strong> no futuro.</li>
-        </ul>
-
-        <h2>Quais empresas e dívidas podem ser negociadas no Limpa Nome?</h2>
-        <p>A rede de parceiros do <strong>Limpa Nome</strong> abrange os principais setores da economia brasileira, permitindo resolver múltiplos débitos em um só lugar.</p>
-
-        <p><strong>Principais credores participantes:</strong></p>
-        <ul>
-          <li><strong>Bancos e Financeiras:</strong> Empréstimos, cheque especial, financiamentos e faturas de cartão de crédito.</li>
-          <li><strong>Telefonia e Internet:</strong> Contas em atraso de operadoras fixas e móveis.</li>
-          <li><strong>Varejo e Lojas de Departamento:</strong> Carnês e cartões de loja (<em>private label</em>).</li>
-          <li><strong>Contas Básicas (Utilities):</strong> Débitos de energia elétrica, água e gás encanado.</li>
-          <li><strong>Educação:</strong> Mensalidades em atraso de faculdades, escolas e cursos livres.</li>
-        </ul>
-
-        <p>Vale lembrar que dívidas não negativadas (apenas contas atrasadas no credor) e pendências caducadas (com mais de 5 anos) também surgem na plataforma como opção de quitação sem impactar o Serasa Score.</p>
-
-        <h2>O Limpa Nome é seguro? Como evitar golpes do boleto/PIX falso</h2>
-        <p>Com a popularização da plataforma, golpistas usam mensagens falsas de WhatsApp e sites clonados para interceptar pagamentos de consumidores.</p>
-
-        <div class="callout-box alert">
-          <strong>🚨 Alerta de Segurança contra Golpes:</strong><br>
-          A plataforma Serasa Limpa Nome <strong>nunca</strong> solicita depósitos em contas de pessoas físicas (CPF) nem envia chaves PIX aleatórias em nome de terceiros.
+        <div class="example-box">
+          <span class="example-badge">Exemplo hipotético (valores fictícios)</span>
+          <h3>Como organizar a decisão antes de clicar em "fechar acordo"</h3>
+          <p>Suponha que uma pessoa hipotética identifique duas pendências ao consultar seu CPF: uma conta de telefonia de <strong>R$ 420,00</strong> (proposta à vista de R$ 250,00) e um saldo de cartão de crédito de <strong>R$ 2.000,00</strong> (proposta à vista de R$ 1.100,00 ou 12x de R$ 145,00 = R$ 1.740,00).</p>
+          <p style="margin-bottom:0;">Se a folga mensal real dessa pessoa após despesas essenciais e pequena reserva for de <strong>R$ 300,00</strong>, quitar primeiro a pendência menor à vista (R$ 250,00) evita quebrar um parcelamento longo que ainda não cabe com segurança, enquanto ela acumula caixa ou renegocia condições mais compatíveis com o banco.</p>
         </div>
 
-        <p><strong>Checklist de validação antes de pagar:</strong></p>
+        <h2 id="seguranca-pagamento">3. Cuidados essenciais antes de pagar boleto ou PIX</h2>
+        <p>Ofertas de renegociação costumam ser alvo frequente de golpes por WhatsApp, SMS e sites clonados. Antes de autorizar qualquer pagamento:</p>
         <ul>
-          <li><strong>Confira o beneficiário:</strong> Na tela de confirmação do PIX ou do boleto, o nome deve ser exatamente o da <strong>empresa credora</strong> ou da <strong>Serasa Experian</strong>.</li>
-          <li><strong>Verifique os canais oficiais:</strong> Só negocie através do site oficial ou pelo app com selo de verificação.</li>
-          <li><strong>Desconfie de promessas de "limpeza imediata" via WhatsApp:</strong> O processo de exclusão do apontamento é automático e não exige taxas de intermediários.</li>
+          <li><strong>Confira razão social e CNPJ do beneficiário na tela do seu banco:</strong> o recebedor precisa corresponder exatamente ao credor ou à plataforma oficial de negociação.</li>
+          <li><strong>Recuse transferências para contas de pessoa física (CPF):</strong> birôs, bancos e órgãos públicos não solicitam PIX para contas pessoais nem cobram "taxa de liberação" para limpar o nome.</li>
+          <li><strong>Prefira consultar via DDA (Débito Direto Autorizado)</strong> ou diretamente no site/app oficial digitado no navegador.</li>
         </ul>
+        <p>Para um checklist completo de verificação antifraude, consulte também o artigo <a href="conferir-boleto-pix-e-canais-oficiais.html">como conferir boleto, PIX e canais oficiais</a>.</p>
 
-        <h2>O que acontece após o pagamento do acordo?</h2>
-        <p>Assim que a primeira parcela ou o valor à vista é compensado, o credor deve dar baixa no registro negativo do seu CPF.</p>
+        <h2 id="prazo-baixa">4. Prazo de baixa da negativação e Súmula 548 do STJ</h2>
+        <p>Após o pagamento integral e efetivo do débito, a responsabilidade por retirar a restrição dos cadastros de inadimplentes é do credor, e não do consumidor.</p>
 
         <div class="callout-box success">
-          <strong>⚠️ Direito do Consumidor (Súmula 548 do STJ):</strong><br>
-          O credor tem o prazo de <strong>até 5 dias úteis</strong>, a contar da efetiva compensação do pagamento, para retirar o nome do devedor dos cadastros de proteção ao crédito (Serasa, SPC, Boa Vista).
+          <strong>Súmula 548 do Superior Tribunal de Justiça (STJ):</strong><br>
+          <em>"Incumbe ao credor a exclusão do registro da dívida em nome do devedor no cadastro de inadimplentes no prazo de cinco dias úteis, a partir do integral e efetivo pagamento do débito."</em>
         </div>
 
-        <h3>Dívida Caducada vs. Registrato do Banco Central</h3>
-        <p>Quitar uma dívida pelo <strong>Limpa Nome</strong> elimina o risco do <strong>acordo quebrado</strong> e limpa seu nome na praça, mas é importante entender a diferença entre a prescrição no Serasa e o histórico financeiro:</p>
+        <p>Em acordos parcelados, a regra da Súmula 548 refere-se ao pagamento integral e efetivo do débito; por isso, confira no termo contratual quando o credor prevê a exclusão do apontamento (em muitos acordos de novação/parcelamento a retirada ocorre após a compensação da entrada ou da primeira parcela, podendo haver nova cobrança ou registro em caso de inadimplemento posterior).</p>
+        <p>Se o prazo de 5 dias úteis a partir do pagamento integral e efetivo passar sem a baixa devida, procure primeiro o atendimento formal da empresa apresentando o comprovante de pagamento. Caso não haja solução, é possível registrar demanda gratuita no <a href="https://www.consumidor.gov.br" target="_blank" rel="noopener noreferrer">Consumidor.gov.br</a> ou no Procon do seu estado/município.</p>
 
-        <table class="custom-table">
-          <thead>
-            <tr>
-              <th>Tipo de Pendência</th>
-              <th>O que acontece após 5 anos?</th>
-              <th>Aparece para terceiros?</th>
-              <th>Impacto no Crédito</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Dívida Caducada (Prescrita)</strong></td>
-              <td>Sai do Serasa e SPC</td>
-              <td>❌ Não</td>
-              <td>Não afeta o Score, mas o banco de origem mantém registro interno.</td>
-            </tr>
-            <tr>
-              <td><strong>Registrato (SCR - Banco Central)</strong></td>
-              <td>Registro de prejuízo permanece no Bacen</td>
-              <td>⚠️ Restrito</td>
-              <td>Pode restringir crédito no banco onde a dívida foi gerada.</td>
-            </tr>
-          </tbody>
-        </table>
+        <h2 id="caducada-scr">5. Prazo de 5 anos no CDC versus Registrato (SCR)</h2>
+        <p>É comum confundir o limite de permanência nos birôs de crédito com o histórico de operações no Banco Central. O quadro abaixo resume as diferenças com base no Código de Defesa do Consumidor (art. 43) e na documentação do Banco Central:</p>
 
-        <p>Caso o prazo de 5 dias úteis termine e seu nome continue negativado, apresente o comprovante de pagamento diretamente ao suporte da empresa. Se o problema não for resolvido, abra uma reclamação formal no Procon ou busque auxílio jurídico.</p>
+        <div class="table-wrap">
+          <table class="custom-table">
+            <thead>
+              <tr>
+                <th>Registro</th>
+                <th>Base de referência</th>
+                <th>O que mostra</th>
+                <th>Ponto de atenção</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Cadastros de inadimplentes (Serasa, SPC, Boa Vista)</strong></td>
+                <td>CDC, art. 43, §§ 1º e 5º (Lei nº 8.078/1990)</td>
+                <td>Informações negativas referentes a período de até 5 anos.</td>
+                <td>Após 5 anos, a negativação não pode constar nos cadastros, mas a dívida pode continuar existindo administrativamente junto ao credor original.</td>
+              </tr>
+              <tr>
+                <td><strong>Registrato — SCR (Banco Central)</strong></td>
+                <td>Banco Central do Brasil (Sistema de Informações de Créditos)</td>
+                <td>Operações de crédito informadas por instituições financeiras conforme os critérios de risco agregado por instituição do BCB (a vencer, vencidas ou em prejuízo).</td>
+                <td>Não é um cadastro de "nome sujo" comercial, mas instituições financeiras podem consultar o histórico (mediante autorização) ao analisar crédito.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
 
-        <hr style="margin: 32px 0; border: none; border-top: 1px dashed var(--gray-300);">
+        <div class="sources-box">
+          <h2>Fontes oficiais consultadas</h2>
+          <ul>
+            <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener noreferrer">Planalto — Lei nº 8.078/1990 (Código de Defesa do Consumidor, art. 43)</a></li>
+            <li><a href="https://scon.stj.jus.br/SCON/sumstj/toc.jsp?O=JT&amp;livre=%27548%27.num." target="_blank" rel="noopener noreferrer">Superior Tribunal de Justiça (STJ) — Súmula 548</a></li>
+            <li><a href="https://www.bcb.gov.br/meubc/relatorioemprestimofinanciamento/" target="_blank" rel="noopener noreferrer">Banco Central do Brasil — Relatório de Empréstimos e Financiamentos (SCR) no Registrato</a></li>
+            <li><a href="https://www.bcb.gov.br/estabilidadefinanceira/scr/" target="_blank" rel="noopener noreferrer">Banco Central do Brasil — Sistema de Informações de Créditos (SCR)</a></li>
+            <li><a href="https://www.consumidor.gov.br" target="_blank" rel="noopener noreferrer">Consumidor.gov.br — Secretaria Nacional do Consumidor (Senacon/MJSP)</a></li>
+            <li><a href="https://www.serasa.com.br" target="_blank" rel="noopener noreferrer">Serasa — Portal oficial de consulta ao CPF e orientações ao consumidor</a></li>
+          </ul>
+        </div>
 
-        <p style="font-size: 0.82rem; color: var(--gray-600);">
-          <strong>📌 Aviso Legal:</strong> <em>Este portal possui caráter exclusivamente informativo. Não realizamos renegociações diretas de dívidas e não cobramos taxas por serviços. Acesse sempre os canais oficiais do Serasa (serasa.com.br).</em>
+        <p class="legal-note">
+          <strong>Aviso editorial:</strong> Este conteúdo tem finalidade estritamente informativa e educativa. O Guia do Nome Limpo não é instituição financeira, não intermedia acordos, não cobra taxas e não garante descontos, remoção de restrições ou aprovação de crédito. Em situações jurídicas específicas, busque o Procon, a Defensoria Pública ou um advogado.
         </p>
-
       </div>
     </article>
 
     <!-- SIDEBAR DO ARTIGO -->
-    <aside>
-      <div class="sidebar-block">
-        <h4>Quer simular um acordo?</h4>
-        <p style="font-size: 0.88rem; color: var(--gray-600); margin-bottom: 16px;">Use nossa calculadora gratuita para descobrir quanto você pode economizar na quitação à vista.</p>
-        <a href="index.html#calculadora" class="btn btn-primary" style="width: 100%;">Usar Calculadora →</a>
+    <aside class="sidebar" aria-label="Ferramentas e próximos passos">
+      <div class="side-block">
+        <h4>Simule sua proposta</h4>
+        <p style="font-size:.9rem; color:var(--gray-600); margin-bottom:14px;">Teste o desconto à vista, compare com o total parcelado e estime sua margem mensal no navegador.</p>
+        <a href="calculadoras.html" class="btn btn-primary btn-block">Abrir Calculadoras →</a>
       </div>
 
-      <div class="sidebar-block" style="background: var(--navy-900); color: #fff;">
-        <h4 style="color: #fff;">Consultar CPF</h4>
-        <p style="font-size: 0.85rem; color: var(--gray-300); margin-bottom: 16px;">Verifique suas dívidas diretamente nos canais oficiais de forma gratuita.</p>
-        <a href="https://www.serasa.com.br/limpa-nome-online/" target="_blank" rel="nofollow sponsored" class="btn btn-primary" style="width: 100%; background: var(--clean-green);">Ir para o Limpa Nome</a>
+      <div class="side-block">
+        <h4>Próximas leituras</h4>
+        <ul style="display:flex; flex-direction:column; gap:12px; font-size:.9rem;">
+          <li><a href="comparar-custo-total-a-vista-versus-parcelado.html" style="color:var(--blue-500); font-weight:600; text-decoration:underline;">À vista ou parcelado: como comparar o custo total</a></li>
+          <li><a href="conferir-boleto-pix-e-canais-oficiais.html" style="color:var(--blue-500); font-weight:600; text-decoration:underline;">Como conferir boleto, PIX e canais oficiais</a></li>
+          <li><a href="organizar-orcamento-antes-de-aceitar-proposta.html" style="color:var(--blue-500); font-weight:600; text-decoration:underline;">Como organizar o orçamento antes do acordo</a></li>
+        </ul>
       </div>
     </aside>
 
@@ -335,14 +214,51 @@
   <!-- ============ FOOTER ============ -->
   <footer class="site">
     <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <svg class="mark" viewBox="0 0 34 34" fill="none" aria-hidden="true"><circle cx="17" cy="17" r="15.5" stroke="#5b8fff" stroke-width="2"/><path d="M9 17.5L14.2 22.5L25 11" stroke="#1fae6f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Guia do Nome Limpo</span>
+          </a>
+          <p>Portal educativo e independente sobre crédito, organização financeira e renegociação de dívidas para o leitor brasileiro.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Conteúdo</h5>
+          <ul>
+            <li><a href="todos-os-artigos.html">Todos os Artigos</a></li>
+            <li><a href="guias-de-renegociacao.html">Guias de Renegociação</a></li>
+            <li><a href="organizacao-financeira.html">Organização Financeira</a></li>
+            <li><a href="entender-score.html">Entender Score</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Ferramentas &amp; Temas</h5>
+          <ul>
+            <li><a href="calculadoras.html">Calculadoras Financeiras</a></li>
+            <li><a href="renda-extra.html">Renda Extra</a></li>
+            <li><a href="carreira-cursos.html">Carreira &amp; Cursos</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Institucional</h5>
+          <ul>
+            <li><a href="sobre.html">Sobre o Guia</a></li>
+            <li><a href="termos-de-uso.html">Termos de Uso</a></li>
+            <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+          </ul>
+        </div>
+      </div>
       <div class="footer-bottom">
-        <span>© 2026 Guia do Nome Limpo. Todos os direitos reservados.</span>
-        <div>
-          <a href="index.html">Página Inicial</a>
+        <span>© 2026 Guia do Nome Limpo — Conteúdo exclusivamente educativo e informativo.</span>
+        <div class="legal-links">
+          <a href="sobre.html">Sobre</a>
+          <a href="termos-de-uso.html">Termos de Uso</a>
+          <a href="politica-de-privacidade.html">Política de Privacidade</a>
         </div>
       </div>
     </div>
   </footer>
 
+  <script src="assets/js/site.js"></script>
 </body>
 </html>

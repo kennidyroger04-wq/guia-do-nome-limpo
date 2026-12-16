@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Checklist visual de segurança para conferir boleto, PIX e canais oficiais</title>
+  <desc id="d3">Diagrama com quatro pontos de checagem antes de pagar um acordo: confirmar canal oficial, conferir razão social e CNPJ do beneficiário na tela do banco, checar código do banco e DDA, e desconfiar de cobranças em CPF de terceiros.</desc>
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1a30"/>
+      <stop offset="100%" stop-color="#16345e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bg3)"/>
+
+  <text x="48" y="52" fill="#91b4ff" font-family="monospace" font-size="13" font-weight="700" letter-spacing="2">SEGURANÇA FINANCEIRA · PREVENÇÃO A FRAUDES</text>
+  <text x="48" y="84" fill="#ffffff" font-family="sans-serif" font-size="25" font-weight="700">Como conferir boletos, PIX e canais oficiais</text>
+
+  <!-- Left Shield Panel -->
+  <rect x="48" y="116" width="236" height="236" rx="14" fill="#0f2745" stroke="#1fae6f" stroke-width="1.6"/>
+  <path d="M166 150 L216 170 V218 C216 254 192 278 166 290 C140 278 116 254 116 218 V170 Z" fill="#123d35" stroke="#1fae6f" stroke-width="2.5"/>
+  <path d="M148 218 L161 231 L188 202" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="166" y="322" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">Regra de ouro</text>
+  <text x="166" y="340" fill="#c4cedd" font-family="sans-serif" font-size="12" text-anchor="middle">Na dúvida, não pague antes de validar</text>
+
+  <!-- Right 4 Checklist Rows -->
+  <g transform="translate(308,116)">
+    <rect x="0" y="0" width="444" height="50" rx="10" fill="#0f2745" stroke="#2f6fed" stroke-width="1.3"/>
+    <circle cx="28" cy="25" r="11" fill="#1fae6f"/>
+    <text x="28" y="29" fill="#ffffff" font-family="monospace" font-size="12" font-weight="700" text-anchor="middle">1</text>
+    <text x="52" y="22" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">Acesse o site ou app oficial do credor</text>
+    <text x="52" y="39" fill="#c4cedd" font-family="sans-serif" font-size="12">Evite links recebidos por mensagens não solicitadas</text>
+
+    <rect x="0" y="62" width="444" height="50" rx="10" fill="#0f2745" stroke="#2f6fed" stroke-width="1.3"/>
+    <circle cx="28" cy="87" r="11" fill="#1fae6f"/>
+    <text x="28" y="91" fill="#ffffff" font-family="monospace" font-size="12" font-weight="700" text-anchor="middle">2</text>
+    <text x="52" y="84" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">Confira razão social e CNPJ no app do banco</text>
+    <text x="52" y="101" fill="#c4cedd" font-family="sans-serif" font-size="12">Valide quem realmente receberá antes de confirmar</text>
+
+    <rect x="0" y="124" width="444" height="50" rx="10" fill="#0f2745" stroke="#2f6fed" stroke-width="1.3"/>
+    <circle cx="28" cy="149" r="11" fill="#1fae6f"/>
+    <text x="28" y="153" fill="#ffffff" font-family="monospace" font-size="12" font-weight="700" text-anchor="middle">3</text>
+    <text x="52" y="146" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">Use DDA e confira os 3 dígitos do banco</text>
+    <text x="52" y="163" fill="#c4cedd" font-family="sans-serif" font-size="12">Boletos registrados aparecem no ambiente do seu banco</text>
+
+    <rect x="0" y="186" width="444" height="50" rx="10" fill="#2b1720" stroke="#e35b5b" stroke-width="1.4"/>
+    <circle cx="28" cy="211" r="11" fill="#e35b5b"/>
+    <text x="28" y="216" fill="#ffffff" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">!</text>
+    <text x="52" y="208" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">Recuse PIX em CPF de terceiros ou taxas extras</text>
+    <text x="52" y="225" fill="#f7caca" font-family="sans-serif" font-size="12">Órgãos oficiais não cobram taxa para consultar ou limpar nome</text>
+  </g>
+
+  <text x="48" y="388" fill="#9fb2cc" font-family="sans-serif" font-size="12">Referências educativas: orientações de segurança do Banco Central do Brasil e da FEBRABAN.</text>
+</svg>

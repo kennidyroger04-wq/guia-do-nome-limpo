@@ -3,254 +3,229 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<!-- METADADOS DE SEO -->
-<title>Entenda seu Score e Descubra seu Perfil de Crédito — Guia do Nome Limpo</title>
-<meta name="description" content="Faça nosso quiz de crédito e descubra quais cartões e empréstimos estão disponíveis para a sua faixa de score.">
-
+<title>Como Funciona o Score de Crédito no Brasil — Guia do Nome Limpo</title>
+<meta name="description" content="Entenda de forma educativa o que é o score de crédito (0 a 1.000), quais fatores costumam influenciar a pontuação, o que é mito e onde consultar gratuitamente.">
+<link rel="canonical" href="https://guiadonomelimpo.com.br/entender-score.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Como Funciona o Score de Crédito no Brasil — Guia do Nome Limpo">
+<meta property="og:description" content="Guia educativo sem coleta de dados sobre score de crédito, Cadastro Positivo, consulta gratuita em birôs oficiais e prevenção a golpes.">
+<meta property="og:url" content="https://guiadonomelimpo.com.br/entender-score.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-<style>
-  /* ============ TOKENS ============ */
-  :root{
-    --navy-900:#0a1a30; --navy-800:#0f2745; --navy-700:#16345e;
-    --blue-500:#2f6fed; --blue-400:#5b8fff; --gray-600:#5b6b82;
-    --gray-300:#c4cedd; --gray-100:#eef1f6; --white:#ffffff;
-    --clean-green:#1fae6f; --clean-green-soft:#e4f7ee; --dirty-red:#e35b5b;
-    --font-display:'Space Grotesk', sans-serif; --font-body:'Inter', sans-serif; --font-mono:'JetBrains Mono', monospace;
-    --radius-sm:6px; --radius-md:10px; --radius-lg:18px; --max-w:1180px;
-  }
-
-  *{box-sizing:border-box; margin:0; padding:0;}
-  html{scroll-behavior:smooth;}
-  body{ font-family:var(--font-body); background:var(--gray-100); color:var(--navy-900); line-height:1.5; -webkit-font-smoothing:antialiased; }
-  img,svg{display:block; max-width:100%;}
-  a{color:inherit; text-decoration:none;}
-  ul{list-style:none;}
-  button{font-family:inherit; cursor:pointer;}
-  .wrap{max-width:var(--max-w); margin:0 auto; padding:0 24px;}
-  .eyebrow{ font-family:var(--font-mono); font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; font-weight:600; }
-
-  /* ============ BUTTONS ============ */
-  .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 24px; font-weight: 600; font-size: 0.95rem; border-radius: var(--radius-sm); transition: all 0.2s ease; border: 1px solid transparent; width: 100%; }
-  .btn-primary { background: var(--blue-500); color: var(--white); }
-  .btn-primary:hover { background: var(--blue-400); }
-
-  /* ============ HEADER ============ */
-  header.site { background: var(--white); border-bottom: 1px solid var(--gray-300); position: sticky; top: 0; z-index: 100; }
-  .header-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 24px; }
-  .logo { display: flex; align-items: center; gap: 12px; font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: var(--navy-900); }
-  .logo small { display: block; font-family: var(--font-body); font-size: 0.7rem; font-weight: 400; color: var(--gray-600); }
-  nav.primary ul { display: flex; align-items: center; gap: 24px; }
-  nav.primary a { font-weight: 500; font-size: 0.9rem; color: var(--navy-900); transition: color 0.2s ease; }
-  nav.primary a:hover { color: var(--blue-500); }
-  
-  /* Dropdown Styles */
-  .has-dropdown { position: relative; }
-  @media (min-width: 721px) { .has-dropdown::after { content: ''; position: absolute; bottom: -15px; left: 0; width: 100%; height: 15px; } }
-  .dropdown-menu { position: absolute; top: 100%; left: 50%; transform: translateX(-50%) translateY(15px); background: var(--white); border: 1px solid var(--gray-300); border-top: 3px solid var(--blue-500); border-radius: 0 0 var(--radius-sm) var(--radius-sm); box-shadow: 0 14px 30px rgba(10,26,48,0.12); min-width: 240px; padding: 8px 0; opacity: 0; visibility: hidden; transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1); display: flex; flex-direction: column; gap: 0; z-index: 10; }
-  @media (min-width: 721px) { .has-dropdown:hover .dropdown-menu { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(4px); } }
-  .dropdown-menu a { display: block; padding: 10px 20px; font-size: 0.88rem; font-weight: 500; color: var(--navy-800); transition: all 0.2s ease; }
-  .dropdown-menu a:hover { background: var(--gray-100); color: var(--blue-500); padding-left: 26px; }
-
-  /* ============ SCORE HERO & QUIZ ============ */
-  .score-hero { background: linear-gradient(180deg, var(--navy-900) 0%, var(--navy-800) 100%); color: var(--white); padding: 56px 0 80px; text-align: center; }
-  .score-hero h1 { font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; margin-bottom: 16px; }
-  .score-hero p { color: var(--gray-300); max-width: 60ch; font-size: 1.05rem; margin: 0 auto 40px; }
-
-  /* Bloco do Quiz */
-  .quiz-box { background: var(--white); border-radius: var(--radius-md); padding: 40px; max-width: 600px; margin: 0 auto; box-shadow: 0 20px 40px rgba(0,0,0,0.15); color: var(--navy-900); text-align: left; }
-  .quiz-step { margin-bottom: 24px; }
-  .quiz-label { font-weight: 600; font-size: 1.05rem; margin-bottom: 12px; display: block; }
-  
-  .radio-group { display: flex; flex-direction: column; gap: 10px; }
-  .radio-option { display: flex; align-items: center; gap: 12px; border: 1px solid var(--gray-300); padding: 14px 16px; border-radius: var(--radius-sm); cursor: pointer; transition: all 0.2s ease; }
-  .radio-option:hover { border-color: var(--blue-400); background: var(--gray-100); }
-  .radio-option input[type="radio"] { accent-color: var(--blue-500); transform: scale(1.2); }
-  
-  .input-field { width: 100%; padding: 14px 16px; border: 1px solid var(--gray-300); border-radius: var(--radius-sm); font-size: 1rem; font-family: inherit; margin-bottom: 8px; }
-  .input-field:focus { outline: none; border-color: var(--blue-500); box-shadow: 0 0 0 3px rgba(47,111,237,0.1); }
-
-  /* ============ OFFERS SECTION ============ */
-  .offers-section { padding: 64px 0; }
-  .section-title { text-align: center; margin-bottom: 40px; }
-  .section-title h2 { font-family: var(--font-display); font-size: 1.8rem; color: var(--navy-900); margin-bottom: 8px; }
-  
-  .offers-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-  .offer-card { background: var(--white); border: 1px solid var(--gray-300); border-radius: var(--radius-md); padding: 32px 24px; text-align: center; transition: transform 0.2s ease; }
-  .offer-card:hover { transform: translateY(-5px); border-color: var(--blue-400); box-shadow: 0 10px 25px rgba(10,26,48,.08); }
-  
-  .offer-badge { display: inline-block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; padding: 6px 12px; border-radius: 100px; margin-bottom: 16px; }
-  .badge-low { background: #fff5f5; color: var(--dirty-red); }
-  .badge-med { background: #fff8e6; color: #d97706; }
-  .badge-high { background: var(--clean-green-soft); color: var(--clean-green); }
-  
-  .offer-card h3 { font-family: var(--font-display); font-size: 1.3rem; margin-bottom: 12px; }
-  .offer-card p { font-size: 0.9rem; color: var(--gray-600); margin-bottom: 24px; min-height: 60px; }
-  .offer-features { text-align: left; margin-bottom: 24px; font-size: 0.85rem; color: var(--navy-800); display: flex; flex-direction: column; gap: 8px; }
-  .offer-features li { display: flex; align-items: center; gap: 8px; }
-  .offer-features svg { width: 16px; height: 16px; color: var(--clean-green); flex-shrink: 0; }
-
-  /* FOOTER */
-  footer.site { background: var(--navy-900); color: var(--gray-300); padding: 40px 0 20px; }
-  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; margin-top: 20px; font-size: 0.8rem; display: flex; justify-content: space-between; }
-
-  @media (max-width: 850px){
-    .offers-grid { grid-template-columns: 1fr; }
-    .quiz-box { padding: 24px; }
-  }
-</style>
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
   <!-- ============ HEADER ============ -->
-  <header class="site">
+  <header class="site" id="topo">
     <div class="header-inner wrap">
       <a href="index.html" class="logo">
-        <svg width="32" height="32" viewBox="0 0 34 34" fill="none"><circle cx="17" cy="17" r="15.5" stroke="#2f6fed" stroke-width="2"/><path d="M9 17.5L14.2 22.5L25 11" stroke="#1fae6f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span>Guia do Nome Limpo</span>
+        <svg class="mark" viewBox="0 0 34 34" fill="none" aria-hidden="true"><circle cx="17" cy="17" r="15.5" stroke="#2f6fed" stroke-width="2"/><path d="M9 17.5L14.2 22.5L25 11" stroke="#1fae6f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Guia do Nome Limpo<small>Crédito, orçamento &amp; renegociação</small></span>
       </a>
 
-      <nav class="primary">
+      <nav class="primary" id="primaryNav" aria-label="Navegação principal">
         <ul>
           <li><a href="guias-de-renegociacao.html">Guias de Renegociação</a></li>
-          <li><a href="entender-score.html" style="color: var(--blue-500);">Entender Score</a></li>
+          <li><a href="entender-score.html" aria-current="page">Entender Score</a></li>
           <li><a href="calculadoras.html">Calculadoras</a></li>
           <li class="has-dropdown">
-            <a href="#">Artigos ▾</a>
+            <button type="button" class="dropdown-toggle" aria-expanded="false">Artigos <span aria-hidden="true">▾</span></button>
             <ul class="dropdown-menu">
-              <li><a href="renda-extra.html">Renda Extra</a></li>
-              <li><a href="carreira-cursos.html">Carreira & Cursos</a></li>
+              <li><a href="todos-os-artigos.html">Todos os Artigos</a></li>
               <li><a href="organizacao-financeira.html">Organização Financeira</a></li>
+              <li><a href="renda-extra.html">Renda Extra</a></li>
+              <li><a href="carreira-cursos.html">Carreira &amp; Cursos</a></li>
               <li><a href="sobre.html">Sobre o Guia</a></li>
             </ul>
           </li>
         </ul>
       </nav>
 
-      <div>
-        <a href="https://www.serasa.com.br" target="_blank" rel="nofollow sponsored" class="btn btn-primary" style="padding: 10px 20px;">Consultar Dívidas Grátis</a>
+      <div class="header-cta">
+        <a href="calculadoras.html" class="btn btn-primary">Simular Acordo</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="primaryNav">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- ============ SCORE HERO & QUIZ ============ -->
-  <section class="score-hero">
+  <!-- ============ HERO ============ -->
+  <section class="category-hero">
     <div class="wrap">
-      <span class="eyebrow" style="color: var(--blue-400); margin-bottom: 12px; display: block;">Análise de Perfil Financeiro</span>
-      <h1>Descubra o que seu Score pode comprar hoje</h1>
-      <p>Responda 3 perguntas rápidas e receba uma lista personalizada de cartões e empréstimos que aprovam pessoas com o seu perfil.</p>
-
-      <!-- Formulário estruturado para futura integração -->
-      <div class="quiz-box">
-        <form id="quiz-score" onsubmit="event.preventDefault(); alert('Em breve: Integração para enviar seu roteiro personalizado no WhatsApp!');">
-          
-          <div class="quiz-step">
-            <span class="quiz-label">1. Como está a sua situação atual no Serasa/SPC?</span>
-            <div class="radio-group">
-              <label class="radio-option">
-                <input type="radio" name="situacao" value="negativado" required>
-                Estou com o nome sujo (negativado)
-              </label>
-              <label class="radio-option">
-                <input type="radio" name="situacao" value="limpo_score_baixo">
-                Nome limpo, mas score baixo (rejeitado em análises)
-              </label>
-              <label class="radio-option">
-                <input type="radio" name="situacao" value="limpo_score_alto">
-                Nome limpo e score alto (busco cartões melhores)
-              </label>
-            </div>
-          </div>
-
-          <div class="quiz-step">
-            <span class="quiz-label">2. Qual o seu principal objetivo agora?</span>
-            <div class="radio-group">
-              <label class="radio-option">
-                <input type="radio" name="objetivo" value="cartao_credito" required>
-                Conseguir um Cartão de Crédito
-              </label>
-              <label class="radio-option">
-                <input type="radio" name="objetivo" value="emprestimo">
-                Conseguir um Empréstimo
-              </label>
-            </div>
-          </div>
-
-          <div class="quiz-step">
-            <span class="quiz-label">3. Para onde devemos enviar sua análise gratuita?</span>
-            <input type="text" id="nome" name="nome" class="input-field" placeholder="Seu primeiro nome" required>
-            <input type="tel" id="whatsapp" name="whatsapp" class="input-field" placeholder="Seu WhatsApp (com DDD)" required>
-            <p style="font-size: 0.75rem; color: var(--gray-600); margin-top: 4px;">Não enviamos spam. Seus dados estão seguros.</p>
-          </div>
-
-          <button type="submit" class="btn btn-primary" style="padding: 16px; font-size: 1.05rem;">Analisar Meu Perfil Agora →</button>
-        
-        </form>
-      </div>
-
+      <span class="eyebrow">GUIA EDUCATIVO · SEM COLETA DE DADOS</span>
+      <h1>Entenda como funciona o Score de Crédito</h1>
+      <p>Saiba o que representa a pontuação de 0 a 1.000 usada pelos birôs de crédito no Brasil, por que o score não garante aprovação de cartões ou empréstimos e como consultar sua pontuação apenas nos canais oficiais gratuitos.</p>
     </div>
   </section>
 
-  <!-- ============ OFFERS SECTION ============ -->
-  <section class="wrap offers-section">
-    <div class="section-title">
-      <h2>Prateleira de Ofertas (Exemplo)</h2>
-      <p style="color: var(--gray-600);">Opções mapeadas de acordo com as faixas de crédito do mercado.</p>
-    </div>
+  <!-- ============ MAIN CONTENT ============ -->
+  <main class="wrap section" id="conteudo-principal">
 
-    <div class="offers-grid">
-      
-      <!-- Oferta: Score Baixo / Negativado -->
-      <div class="offer-card">
-        <span class="offer-badge badge-low">Para Negativados</span>
-        <h3>Cartão SuperDigital</h3>
-        <p>Cartão pré-pago sem anuidade e sem consulta ao SPC/Serasa. Perfeito para quem está com restrição.</p>
-        <ul class="offer-features">
-          <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Aprovação garantida</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Conta digital gratuita</li>
-        </ul>
-        <a href="#" class="btn btn-primary" style="background: var(--navy-900);">Solicitar Cartão</a>
+    <figure class="article-cover" style="margin-bottom:36px;">
+      <img src="assets/img/diagrama-entender-score.svg" alt="Diagrama educativo mostrando a escala de 0 a 1.000 do score de crédito e quatro fatores gerais observados pelos birôs: pagamentos em dia, dívidas ativas, relacionamento no mercado e busca por crédito" width="800" height="420">
+      <figcaption>Diagrama ilustrativo: cada birô (Serasa, SPC Brasil, Boa Vista/Equifax, Quod) calcula a própria pontuação e cada instituição financeira adota sua política interna de crédito.</figcaption>
+    </figure>
+
+    <section style="margin-bottom:44px;">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">CONCEITO BÁSICO</span>
+          <h2>O que o score mede — e o que ele não promete</h2>
+        </div>
       </div>
 
-      <!-- Oferta: Score Médio -->
-      <div class="offer-card">
-        <span class="offer-badge badge-med">Score Médio (300+)</span>
-        <h3>Will Bank</h3>
-        <p>Cartão de crédito sem anuidade com alta taxa de aprovação para quem está com o nome limpo há pouco tempo.</p>
-        <ul class="offer-features">
-          <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Sem anuidade para sempre</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Limite inicial amigável</li>
-        </ul>
-        <a href="#" class="btn btn-primary">Solicitar Cartão</a>
+      <div class="info-grid">
+        <article class="info-card">
+          <span class="badge-pill badge-blue">Modelo estatístico</span>
+          <h3>Pontuação dinâmica de 0 a 1.000</h3>
+          <p>O score de crédito é uma nota estatística calculada por birôs de crédito que estima a probabilidade de pagamento de compromissos em dia nos meses seguintes. Ele muda ao longo do tempo conforme novos dados entram ou saem do histórico.</p>
+        </article>
+
+        <article class="info-card">
+          <span class="badge-pill badge-amber">Sem garantia de crédito</span>
+          <h3>Score alto não garante aprovação</h3>
+          <p>Nenhuma pontuação assegura aprovação de cartão, financiamento ou empréstimo. Bancos e financeiras também avaliam renda comprovada, comprometimento atual, relacionamento interno e regras próprias de risco.</p>
+        </article>
+
+        <article class="info-card">
+          <span class="badge-pill badge-green">Consulta gratuita</span>
+          <h3>Consultar o próprio CPF não baixa a nota</h3>
+          <p>Verificar sua própria pontuação nos portais oficiais dos birôs é gratuito e, segundo os próprios birôs, não reduz o score. O que pode pesar na análise são múltiplos pedidos de crédito feitos em instituições diferentes em curto intervalo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section style="margin-bottom:44px;">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">FATORES OBSERVADOS</span>
+          <h2>Principais pilares citados pelos birôs de crédito</h2>
+        </div>
       </div>
 
-      <!-- Oferta: Score Alto -->
-      <div class="offer-card">
-        <span class="offer-badge badge-high">Score Alto (700+)</span>
-        <h3>Nubank Ultravioleta</h3>
-        <p>Cartão Black com 1% de cashback que rende a 200% do CDI. Acesso a salas VIP e benefícios premium.</p>
-        <ul class="offer-features">
-          <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Mastercard Black</li>
-          <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Cashback que não expira</li>
-        </ul>
-        <a href="#" class="btn btn-primary">Solicitar Cartão</a>
+      <div class="article-content" style="padding:28px 32px;">
+        <div class="article-body">
+          <p>Embora cada birô adote metodologia própria e possa ajustar seus pesos ao longo do tempo, a documentação pública da Serasa e as regras do <strong>Cadastro Positivo</strong> (Lei nº 12.414/2011) apontam fatores recorrentes observados nas análises:</p>
+          <ul>
+            <li><strong>Histórico de pagamentos (Cadastro Positivo):</strong> regularidade no pagamento de faturas, parcelas de crédito e contas de consumo registradas no sistema.</li>
+            <li><strong>Pendências e dívidas em aberto:</strong> existência de registros de inadimplência ativos nos bancos de dados de proteção ao crédito.</li>
+            <li><strong>Tempo de relacionamento com o mercado:</strong> histórico construído ao longo do tempo com instituições financeiras e contratos regulares.</li>
+            <li><strong>Buscas recentes por crédito:</strong> frequência com que empresas consultam o CPF a partir de solicitações de cartão, empréstimo ou financiamento.</li>
+            <li><strong>Dados cadastrais atualizados:</strong> consistência de informações básicas mantidas nos cadastros oficiais.</li>
+          </ul>
+
+          <div class="callout-box alert">
+            <strong>Alerta contra golpes de "aumento de score":</strong><br>
+            Não existe serviço legítimo capaz de aumentar seu score mediante pagamento de taxa, PIX ou "liminar". A pontuação reflete os dados reais do histórico financeiro e os critérios estatísticos adotados por cada birô ao longo do tempo. Em caso de dúvida, confira nosso guia sobre <a href="conferir-boleto-pix-e-canais-oficiais.html">como identificar fraudes e validar canais oficiais</a>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-bottom:44px;">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">MITO VS. FATO</span>
+          <h2>Dúvidas comuns sobre score de crédito</h2>
+        </div>
       </div>
 
-    </div>
-  </section>
+      <div class="info-grid cols-2">
+        <article class="info-card">
+          <span class="badge-pill badge-red">Mito</span>
+          <h3>"Quitar uma dívida faz o score subir imediatamente para 800"</h3>
+          <p>Regularizar pendências é um passo importante e, após o pagamento integral e efetivo do débito, incumbe ao credor excluir o apontamento em cinco dias úteis (Súmula 548 do STJ); contudo, a variação da pontuação não segue um número fixo nem ocorre na mesma proporção para todas as pessoas.</p>
+        </article>
+
+        <article class="info-card">
+          <span class="badge-pill badge-red">Mito</span>
+          <h3>"Sites ou grupos de WhatsApp conseguem prever qual cartão vai aprovar"</h3>
+          <p>Este portal não prevê aprovação de crédito e não coleta seu nome ou WhatsApp para ofertar cartões. Apenas a instituição financeira emissora decide sobre a concessão após análise própria.</p>
+        </article>
+
+        <article class="info-card">
+          <span class="badge-pill badge-green">Fato</span>
+          <h3>"Existe diferença entre birôs de crédito e o Registrato do Banco Central"</h3>
+          <p>Birôs privados exibem apontamentos de inadimplência e score. Já o <strong>Relatório de Empréstimos e Financiamentos (SCR)</strong>, acessível gratuitamente pelo Registrato do Banco Central, apresenta operações de crédito informadas pelas instituições financeiras segundo os critérios de risco agregado definidos pelo BCB.</p>
+        </article>
+
+        <article class="info-card">
+          <span class="badge-pill badge-green">Fato</span>
+          <h3>"Você pode consultar gratuitamente sua situação nos canais oficiais"</h3>
+          <p>Você pode verificar sua situação sem pagar taxas diretamente em <a href="https://www.serasa.com.br/score/" target="_blank" rel="noopener noreferrer" style="color:var(--blue-500); text-decoration:underline;">serasa.com.br/score</a>, <a href="https://www.consumidorpositivo.com.br" target="_blank" rel="noopener noreferrer" style="color:var(--blue-500); text-decoration:underline;">consumidorpositivo.com.br</a>, <a href="https://www.spcbrasil.org.br" target="_blank" rel="noopener noreferrer" style="color:var(--blue-500); text-decoration:underline;">spcbrasil.org.br</a> e <a href="https://www.bcb.gov.br/meubc/relatorioemprestimofinanciamento/" target="_blank" rel="noopener noreferrer" style="color:var(--blue-500); text-decoration:underline;">bcb.gov.br/meubc/relatorioemprestimofinanciamento</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="sources-box" style="margin-top:0;">
+        <h2>Fontes oficiais consultadas</h2>
+        <ul>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12414.htm" target="_blank" rel="noopener noreferrer">Planalto — Lei nº 12.414/2011 (Lei do Cadastro Positivo)</a></li>
+          <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener noreferrer">Planalto — Lei nº 8.078/1990 (Código de Defesa do Consumidor, art. 43)</a></li>
+          <li><a href="https://scon.stj.jus.br/SCON/sumstj/toc.jsp?O=JT&amp;livre=%27548%27.num." target="_blank" rel="noopener noreferrer">Superior Tribunal de Justiça (STJ) — Súmula 548</a></li>
+          <li><a href="https://www.serasa.com.br/score/" target="_blank" rel="noopener noreferrer">Serasa — Informações oficiais sobre o Serasa Score</a></li>
+          <li><a href="https://www.bcb.gov.br/meubc/relatorioemprestimofinanciamento/" target="_blank" rel="noopener noreferrer">Banco Central do Brasil — Relatório de Empréstimos e Financiamentos (SCR) no Registrato</a></li>
+          <li><a href="https://www.bcb.gov.br/estabilidadefinanceira/scr/" target="_blank" rel="noopener noreferrer">Banco Central do Brasil — Sistema de Informações de Créditos (SCR)</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
 
   <!-- ============ FOOTER ============ -->
   <footer class="site">
     <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <svg class="mark" viewBox="0 0 34 34" fill="none" aria-hidden="true"><circle cx="17" cy="17" r="15.5" stroke="#5b8fff" stroke-width="2"/><path d="M9 17.5L14.2 22.5L25 11" stroke="#1fae6f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Guia do Nome Limpo</span>
+          </a>
+          <p>Portal educativo e independente sobre crédito, organização financeira e renegociação de dívidas para o leitor brasileiro.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Conteúdo</h5>
+          <ul>
+            <li><a href="todos-os-artigos.html">Todos os Artigos</a></li>
+            <li><a href="guias-de-renegociacao.html">Guias de Renegociação</a></li>
+            <li><a href="organizacao-financeira.html">Organização Financeira</a></li>
+            <li><a href="entender-score.html">Entender Score</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Ferramentas &amp; Temas</h5>
+          <ul>
+            <li><a href="calculadoras.html">Calculadoras Financeiras</a></li>
+            <li><a href="renda-extra.html">Renda Extra</a></li>
+            <li><a href="carreira-cursos.html">Carreira &amp; Cursos</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Institucional</h5>
+          <ul>
+            <li><a href="sobre.html">Sobre o Guia</a></li>
+            <li><a href="termos-de-uso.html">Termos de Uso</a></li>
+            <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+          </ul>
+        </div>
+      </div>
       <div class="footer-bottom">
-        <span>© 2026 Guia do Nome Limpo. Todos os direitos reservados.</span>
-        <div>
-          <a href="index.html">Página Inicial</a>
+        <span>© 2026 Guia do Nome Limpo — Conteúdo exclusivamente educativo e informativo.</span>
+        <div class="legal-links">
+          <a href="sobre.html">Sobre</a>
+          <a href="termos-de-uso.html">Termos de Uso</a>
+          <a href="politica-de-privacidade.html">Política de Privacidade</a>
         </div>
       </div>
     </div>
   </footer>
 
+  <script src="assets/js/site.js"></script>
 </body>
 </html>
