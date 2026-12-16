@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Comparação ilustrativa de custo total entre pagamento à vista e parcelado</title>
+  <desc id="d2">Gráfico educativo hipotético comparando uma proposta à vista de R$ 1.100,00 com um parcelamento em 12 vezes de R$ 145,00 totalizando R$ 1.740,00, destacando a diferença de R$ 640,00 e a importância de conferir encargos e o CET anual quando aplicável.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1a30"/>
+      <stop offset="100%" stop-color="#16345e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bg2)"/>
+  <g stroke="#ffffff" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 84H800M0 168H800M0 252H800M0 336H800"/>
+  </g>
+
+  <text x="48" y="52" fill="#91b4ff" font-family="monospace" font-size="13" font-weight="700" letter-spacing="2">EXEMPLO HIPOTÉTICO · COMPARAÇÃO DE CUSTO TOTAL</text>
+  <text x="48" y="84" fill="#ffffff" font-family="sans-serif" font-size="25" font-weight="700">À vista vs. parcelado: olhe a soma total, não só a parcela</text>
+
+  <!-- Card Left: À Vista -->
+  <rect x="48" y="118" width="332" height="232" rx="14" fill="#0f2745" stroke="#1fae6f" stroke-width="1.8"/>
+  <rect x="70" y="138" width="136" height="24" rx="12" fill="#123d35"/>
+  <text x="138" y="154" fill="#34d399" font-family="monospace" font-size="11" font-weight="700" text-anchor="middle">PROPOSTA À VISTA</text>
+  <text x="70" y="198" fill="#ffffff" font-family="monospace" font-size="30" font-weight="700">R$ 1.100,00</text>
+  <text x="70" y="224" fill="#c4cedd" font-family="sans-serif" font-size="13">Pagamento único (exemplo ilustrativo)</text>
+  <!-- Bar -->
+  <rect x="70" y="252" width="286" height="16" rx="8" fill="#16345e"/>
+  <rect x="70" y="252" width="180" height="16" rx="8" fill="#1fae6f"/>
+  <text x="70" y="294" fill="#d7e0ee" font-family="sans-serif" font-size="12">• Menor desembolso total no cenário</text>
+  <text x="70" y="316" fill="#d7e0ee" font-family="sans-serif" font-size="12">• Avalie se não zera despesas essenciais</text>
+
+  <!-- Card Right: Parcelado -->
+  <rect x="420" y="118" width="332" height="232" rx="14" fill="#0f2745" stroke="#5b8fff" stroke-width="1.5"/>
+  <rect x="442" y="138" width="166" height="24" rx="12" fill="#1e3a6e"/>
+  <text x="525" y="154" fill="#91b4ff" font-family="monospace" font-size="11" font-weight="700" text-anchor="middle">12x DE R$ 145,00</text>
+  <text x="442" y="198" fill="#ffffff" font-family="monospace" font-size="30" font-weight="700">R$ 1.740,00</text>
+  <text x="442" y="224" fill="#fbd38d" font-family="sans-serif" font-size="13">+R$ 640,00 (+58,18%) sobre o à vista</text>
+  <!-- Bar -->
+  <rect x="442" y="252" width="286" height="16" rx="8" fill="#16345e"/>
+  <rect x="442" y="252" width="180" height="16" rx="8" fill="#2f6fed"/>
+  <rect x="622" y="252" width="106" height="16" rx="8" fill="#f59e0b"/>
+  <text x="442" y="294" fill="#d7e0ee" font-family="sans-serif" font-size="12">• Soma = entrada + todas as parcelas</text>
+  <text x="442" y="316" fill="#d7e0ee" font-family="sans-serif" font-size="12">• Confira encargos e CET anual (se aplicável)</text>
+
+  <text x="48" y="388" fill="#9fb2cc" font-family="sans-serif" font-size="12">Valores fictícios para fins educativos. Simule com os números reais da sua proposta antes de aceitar.</text>
+</svg>

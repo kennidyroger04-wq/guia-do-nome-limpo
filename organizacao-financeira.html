@@ -3,124 +3,53 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<!-- METADADOS DE SEO -->
-<title>Organização Financeira e Controle de Gastos — Guia do Nome Limpo</title>
-<meta name="description" content="Aprenda a montar um orçamento que funciona, cortar gastos sem sofrimento e retomar o controle da sua vida financeira.">
-
+<title>Organização Financeira e Planejamento — Guia do Nome Limpo</title>
+<meta name="description" content="Conteúdos educativos e ferramentas gratuitas para organizar seu orçamento doméstico, proteger despesas essenciais e planejar o pagamento de dívidas.">
+<link rel="canonical" href="https://guiadonomelimpo.com.br/organizacao-financeira.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Organização Financeira e Planejamento — Guia do Nome Limpo">
+<meta property="og:description" content="Aprenda a mapear renda líquida, despesas essenciais e folga mensal antes de assumir novos compromissos.">
+<meta property="og:url" content="https://guiadonomelimpo.com.br/organizacao-financeira.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-<style>
-  /* ============ TOKENS ============ */
-  :root{
-    --navy-900:#0a1a30; --navy-800:#0f2745; --navy-700:#16345e;
-    --blue-500:#2f6fed; --blue-400:#5b8fff; --gray-600:#5b6b82;
-    --gray-300:#c4cedd; --gray-100:#eef1f6; --white:#ffffff;
-    --clean-green:#1fae6f; --clean-green-soft:#e4f7ee; --dirty-red:#e35b5b;
-    --font-display:'Space Grotesk', sans-serif; --font-body:'Inter', sans-serif; --font-mono:'JetBrains Mono', monospace;
-    --radius-sm:6px; --radius-md:10px; --radius-lg:18px; --max-w:1180px;
-  }
-
-  *{box-sizing:border-box; margin:0; padding:0;}
-  html{scroll-behavior:smooth;}
-  body{ font-family:var(--font-body); background:var(--gray-100); color:var(--navy-900); line-height:1.5; -webkit-font-smoothing:antialiased; }
-  img,svg{display:block; max-width:100%;}
-  a{color:inherit; text-decoration:none;}
-  ul{list-style:none;}
-  button{font-family:inherit; cursor:pointer;}
-  .wrap{max-width:var(--max-w); margin:0 auto; padding:0 24px;}
-  .eyebrow{ font-family:var(--font-mono); font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; font-weight:600; }
-
-  /* ============ BUTTONS ============ */
-  .btn { display: inline-flex; align-items: center; justify-content: center; padding: 10px 20px; font-weight: 600; font-size: 0.9rem; border-radius: var(--radius-sm); transition: all 0.2s ease; border: 1px solid transparent; }
-  .btn-primary { background: var(--blue-500); color: var(--white); }
-  .btn-primary:hover { background: var(--blue-400); }
-
-  /* ============ HEADER ============ */
-  header.site { background: var(--white); border-bottom: 1px solid var(--gray-300); position: sticky; top: 0; z-index: 100; }
-  .header-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 24px; }
-  .logo { display: flex; align-items: center; gap: 12px; font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: var(--navy-900); }
-  .logo small { display: block; font-family: var(--font-body); font-size: 0.7rem; font-weight: 400; color: var(--gray-600); }
-  nav.primary ul { display: flex; align-items: center; gap: 24px; }
-  nav.primary a { font-weight: 500; font-size: 0.9rem; color: var(--navy-900); transition: color 0.2s ease; }
-  nav.primary a:hover { color: var(--blue-500); }
-
-  /* Dropdown Styles */
-  .has-dropdown { position: relative; }
-  @media (min-width: 721px) { .has-dropdown::after { content: ''; position: absolute; bottom: -15px; left: 0; width: 100%; height: 15px; } }
-  .dropdown-menu { position: absolute; top: 100%; left: 50%; transform: translateX(-50%) translateY(15px); background: var(--white); border: 1px solid var(--gray-300); border-top: 3px solid var(--blue-500); border-radius: 0 0 var(--radius-sm) var(--radius-sm); box-shadow: 0 14px 30px rgba(10,26,48,0.12); min-width: 240px; padding: 8px 0; opacity: 0; visibility: hidden; transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1); display: flex; flex-direction: column; gap: 0; z-index: 10; }
-  @media (min-width: 721px) { .has-dropdown:hover .dropdown-menu { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(4px); } }
-  .dropdown-menu a { display: block; padding: 10px 20px; font-size: 0.88rem; font-weight: 500; color: var(--navy-800); transition: all 0.2s ease; }
-  .dropdown-menu a:hover { background: var(--gray-100); color: var(--blue-500); padding-left: 26px; }
-
-  /* ============ CATEGORY HERO ============ */
-  .category-hero { background: var(--navy-900); color: var(--white); padding: 48px 0; border-bottom: 4px solid var(--blue-500); }
-  .category-hero h1 { font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; margin-bottom: 12px; }
-  .category-hero p { color: var(--gray-300); max-width: 60ch; font-size: 1.05rem; }
-
-  /* ============ CONTENT LAYOUT ============ */
-  .section { padding: 56px 0; }
-  .content-layout { display: grid; grid-template-columns: 1fr 340px; gap: 40px; align-items: start; }
-  .article-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
-
-  /* Cards */
-  .card { background: var(--white); border: 1px solid var(--gray-300); border-radius: var(--radius-md); overflow: hidden; display: flex; flex-direction: column; transition: transform .18s ease, box-shadow .18s ease; }
-  .card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(10,26,48,.09); border-color: var(--blue-400); }
-  .card .thumb { height: 160px; position: relative; background: linear-gradient(135deg, var(--navy-800), var(--navy-700)); display: flex; align-items: center; justify-content: center; }
-  .card .thumb svg { width: 40px; height: 40px; color: rgba(255,255,255,.35); }
-  .tag { position: absolute; top: 14px; left: 14px; background: rgba(255,255,255,.95); color: var(--navy-800); font-size: .68rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; padding: 5px 10px; border-radius: 100px; }
-  .card .body { padding: 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
-  .card h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; line-height: 1.3; color: var(--navy-900); }
-  .card p { color: var(--gray-600); font-size: .9rem; line-height: 1.55; }
-
-  /* Sidebar */
-  .sidebar { display: flex; flex-direction: column; gap: 24px; position: sticky; top: 92px; }
-  .side-block { background: var(--white); border: 1px solid var(--gray-300); border-radius: var(--radius-md); padding: 22px; }
-  .side-block h4 { font-family: var(--font-display); font-weight: 600; font-size: .98rem; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
-
-  /* FOOTER */
-  footer.site { background: var(--navy-900); color: var(--gray-300); padding: 40px 0 20px; margin-top: 40px; }
-  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; margin-top: 20px; font-size: 0.8rem; display: flex; justify-content: space-between; }
-
-  @media (max-width: 980px){
-    .content-layout { grid-template-columns: 1fr; }
-    .sidebar { position: static; display: grid; grid-template-columns: 1fr 1fr; }
-  }
-  @media (max-width: 720px){
-    .article-grid { grid-template-columns: 1fr; }
-    .sidebar { grid-template-columns: 1fr; }
-  }
-</style>
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
   <!-- ============ HEADER ============ -->
-  <header class="site">
+  <header class="site" id="topo">
     <div class="header-inner wrap">
       <a href="index.html" class="logo">
-        <svg width="32" height="32" viewBox="0 0 34 34" fill="none"><circle cx="17" cy="17" r="15.5" stroke="#2f6fed" stroke-width="2"/><path d="M9 17.5L14.2 22.5L25 11" stroke="#1fae6f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span>Guia do Nome Limpo</span>
+        <svg class="mark" viewBox="0 0 34 34" fill="none" aria-hidden="true"><circle cx="17" cy="17" r="15.5" stroke="#2f6fed" stroke-width="2"/><path d="M9 17.5L14.2 22.5L25 11" stroke="#1fae6f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Guia do Nome Limpo<small>Crédito, orçamento &amp; renegociação</small></span>
       </a>
 
-      <nav class="primary">
+      <nav class="primary" id="primaryNav" aria-label="Navegação principal">
         <ul>
-          <li><a href="guias-de-renegociacao.html" style="color: var(--blue-500);">Guias de Renegociação</a></li>
+          <li><a href="guias-de-renegociacao.html">Guias de Renegociação</a></li>
           <li><a href="entender-score.html">Entender Score</a></li>
           <li><a href="calculadoras.html">Calculadoras</a></li>
           <li class="has-dropdown">
-            <a href="#">Artigos ▾</a>
+            <button type="button" class="dropdown-toggle" aria-expanded="false">Artigos <span aria-hidden="true">▾</span></button>
             <ul class="dropdown-menu">
+              <li><a href="todos-os-artigos.html">Todos os Artigos</a></li>
+              <li><a href="organizacao-financeira.html" aria-current="page">Organização Financeira</a></li>
               <li><a href="renda-extra.html">Renda Extra</a></li>
-              <li><a href="carreira-cursos.html">Carreira & Cursos</a></li>
-              <li><a href="organizacao-financeira.html">Organização Financeira</a></li>
+              <li><a href="carreira-cursos.html">Carreira &amp; Cursos</a></li>
               <li><a href="sobre.html">Sobre o Guia</a></li>
             </ul>
           </li>
         </ul>
       </nav>
 
-      <div>
-        <a href="https://www.serasa.com.br" target="_blank" rel="nofollow sponsored" class="btn btn-primary">Consultar Dívidas Grátis</a>
+      <div class="header-cta">
+        <a href="calculadoras.html" class="btn btn-primary">Simular Acordo</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="primaryNav">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
   </header>
@@ -128,77 +57,79 @@
   <!-- ============ CATEGORY HERO ============ -->
   <section class="category-hero">
     <div class="wrap">
-      <span class="eyebrow" style="color: var(--blue-400); margin-bottom: 8px; display: block;">Central de Artigos</span>
+      <span class="eyebrow">PLANEJAMENTO DOMÉSTICO</span>
       <h1>Organização Financeira</h1>
-      <p>Ferramentas e métodos práticos (como a regra 50/30/20) para você organizar suas contas, fazer o salário render e parar de viver no sufoco.</p>
+      <p>Organizar as contas antes de negociar evita quebrar acordos e protege o essencial do mês. Explore nossos guias publicados e a calculadora de margem mensal.</p>
     </div>
   </section>
 
   <!-- ============ MAIN CONTENT ============ -->
-  <main class="wrap section">
+  <main class="wrap section" id="conteudo-principal">
     <div class="content-layout">
 
-      <!-- LISTA DE ARTIGOS DESTA CATEGORIA -->
       <div>
         <div class="article-grid">
 
-          <!-- ARTIGO 1 (O QUE VOCÊ JÁ CRIOU!) -->
-          <a href="limpa-nome-guia-consultar-cpf-negociar-dividas.html" class="card">
+          <a href="organizar-orcamento-antes-de-aceitar-proposta.html" class="card featured">
             <div class="thumb">
-              <span class="tag" style="background: var(--clean-green-soft); color: var(--clean-green);">Serasa Limpa Nome</span>
-              <svg viewBox="0 0 24 24" fill="none"><path d="M4 19h16M6 15l3-4 3 2 5-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="tag tag-green">Destaque</span>
+              <img src="assets/img/capa-orcamento-antes-acordo.svg" alt="Diagrama educativo de orçamento mensal dividindo renda líquida em despesas essenciais, folga e margem para acordo" width="800" height="420">
             </div>
             <div class="body">
-              <h3>Limpa Nome 2026: Guia Completo para Consultar CPF e Renegociar Dívidas</h3>
-              <p>Veja como consultar seu CPF grátis, negociar dívidas com até 90% de desconto e limpar seu nome em até 5 dias úteis.</p>
+              <h3>Como organizar o orçamento antes de aceitar uma proposta de renegociação</h3>
+              <p>Aprenda a levantar receitas líquidas, listar despesas essenciais, reservar margem de segurança e identificar quando buscar a conciliação prevista na Lei nº 14.181/2021.</p>
+              <div class="meta"><span>Organização Financeira</span><span class="dot-sep" aria-hidden="true"></span><span>8 min de leitura</span></div>
             </div>
           </a>
 
-          <!-- ARTIGO 2 (FUTURO - PLACEHOLDER) -->
-          <a href="#" class="card">
+          <a href="comparar-custo-total-a-vista-versus-parcelado.html" class="card">
             <div class="thumb">
-              <span class="tag">Cartão de Crédito</span>
-              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.6"/></svg>
+              <span class="tag">Cálculo</span>
+              <img src="assets/img/capa-a-vista-vs-parcelado.svg" alt="Comparação ilustrativa de custo total entre proposta à vista e parcelada" width="800" height="420" loading="lazy">
             </div>
             <div class="body">
-              <h3>Como negociar a fatura atrasada do Cartão de Crédito direto com o banco</h3>
-              <p>Estratégias para fugir dos juros do rotativo e conseguir um parcelamento justo antes da dívida virar uma bola de neve.</p>
+              <h3>À vista ou parcelado: como comparar o custo total antes de aceitar um acordo</h3>
+              <p>Entenda como comparar o impacto no caixa mensal com o custo total da dívida e compreender o CET anual nas operações de crédito abrangidas.</p>
+              <div class="meta"><span>Renegociação</span><span class="dot-sep" aria-hidden="true"></span><span>7 min de leitura</span></div>
             </div>
           </a>
 
-          <!-- ARTIGO 3 (FUTURO - PLACEHOLDER) -->
-          <a href="#" class="card">
+          <a href="entender-score.html" class="card">
             <div class="thumb">
-              <span class="tag">Empréstimos</span>
-              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.6"/></svg>
+              <span class="tag">Score</span>
+              <img src="assets/img/diagrama-entender-score.svg" alt="Diagrama educativo sobre a escala de 0 a 1.000 do score de crédito" width="800" height="420" loading="lazy">
             </div>
             <div class="body">
-              <h3>Vale a pena fazer portabilidade de dívida para limpar o nome?</h3>
-              <p>Entenda quando trocar uma dívida cara por uma mais barata é o melhor caminho para sair da inadimplência.</p>
+              <h3>Entenda como funciona o Score de Crédito no Brasil</h3>
+              <p>Veja como o histórico de pagamentos em dia e o Cadastro Positivo se relacionam com a organização das contas.</p>
+              <div class="meta"><span>Score</span><span class="dot-sep" aria-hidden="true"></span><span>6 min de leitura</span></div>
             </div>
           </a>
 
         </div>
       </div>
 
-      <!-- SIDEBAR (MANTENDO A CONSISTÊNCIA) -->
-      <aside class="sidebar">
-        
-        <div class="side-block" style="background: var(--navy-900); color: #fff;">
-          <h4 style="color: #fff;">Consultar CPF</h4>
-          <p style="font-size: 0.85rem; color: var(--gray-300); margin-bottom: 16px;">Verifique suas dívidas diretamente nos canais oficiais de forma gratuita.</p>
-          <a href="https://www.serasa.com.br" target="_blank" rel="nofollow sponsored" class="btn btn-primary" style="width: 100%; background: var(--clean-green);">Ir para o Limpa Nome</a>
-        </div>
-
+      <aside class="sidebar" aria-label="Calculadora e fontes oficiais">
         <div class="side-block">
-          <div style="font-family: var(--font-mono); font-size: 0.65rem; color: var(--gray-600); text-align: right; margin-bottom: 6px; border-bottom: 1px dashed var(--gray-300); padding-bottom: 4px; letter-spacing: 0.1em;">
-            PUBLICIDADE
-          </div>
-          <div style="width: 100%; height: 250px; background: var(--gray-100); display: flex; align-items: center; justify-content: center; color: var(--gray-600); font-size: 0.8rem;">
-            [ Espaço AdSense ]
-          </div>
+          <h4>Calcule sua margem mensal</h4>
+          <p style="font-size:.9rem; color:var(--gray-600); margin-bottom:14px;">Informe renda líquida e despesas essenciais para visualizar um teto ilustrativo antes de assumir parcelas.</p>
+          <a href="calculadoras.html#margem-mensal" class="btn btn-navy btn-block">Abrir Calculadora de Margem →</a>
         </div>
 
+        <div class="side-block dark">
+          <h4>Material oficial do Banco Central</h4>
+          <p>O Banco Central mantém conteúdos gratuitos de cidadania financeira e gestão de finanças pessoais:</p>
+          <div class="official-links">
+            <a href="https://www.bcb.gov.br/cidadaniafinanceira" target="_blank" rel="noopener noreferrer">
+              Cidadania Financeira (BCB)
+              <small>Caderno de Educação Financeira e cursos gratuitos</small>
+            </a>
+            <a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14181.htm" target="_blank" rel="noopener noreferrer">
+              Lei nº 14.181/2021 (Planalto)
+              <small>Texto oficial da Lei do Superendividamento</small>
+            </a>
+          </div>
+        </div>
       </aside>
 
     </div>
@@ -207,14 +138,51 @@
   <!-- ============ FOOTER ============ -->
   <footer class="site">
     <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <svg class="mark" viewBox="0 0 34 34" fill="none" aria-hidden="true"><circle cx="17" cy="17" r="15.5" stroke="#5b8fff" stroke-width="2"/><path d="M9 17.5L14.2 22.5L25 11" stroke="#1fae6f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Guia do Nome Limpo</span>
+          </a>
+          <p>Portal educativo e independente sobre crédito, organização financeira e renegociação de dívidas para o leitor brasileiro.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Conteúdo</h5>
+          <ul>
+            <li><a href="todos-os-artigos.html">Todos os Artigos</a></li>
+            <li><a href="guias-de-renegociacao.html">Guias de Renegociação</a></li>
+            <li><a href="organizacao-financeira.html">Organização Financeira</a></li>
+            <li><a href="entender-score.html">Entender Score</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Ferramentas &amp; Temas</h5>
+          <ul>
+            <li><a href="calculadoras.html">Calculadoras Financeiras</a></li>
+            <li><a href="renda-extra.html">Renda Extra</a></li>
+            <li><a href="carreira-cursos.html">Carreira &amp; Cursos</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Institucional</h5>
+          <ul>
+            <li><a href="sobre.html">Sobre o Guia</a></li>
+            <li><a href="termos-de-uso.html">Termos de Uso</a></li>
+            <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+          </ul>
+        </div>
+      </div>
       <div class="footer-bottom">
-        <span>© 2026 Guia do Nome Limpo. Todos os direitos reservados.</span>
-        <div>
-          <a href="index.html">Página Inicial</a>
+        <span>© 2026 Guia do Nome Limpo — Conteúdo exclusivamente educativo e informativo.</span>
+        <div class="legal-links">
+          <a href="sobre.html">Sobre</a>
+          <a href="termos-de-uso.html">Termos de Uso</a>
+          <a href="politica-de-privacidade.html">Política de Privacidade</a>
         </div>
       </div>
     </div>
   </footer>
 
+  <script src="assets/js/site.js"></script>
 </body>
 </html>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="t4 d4">
+  <title id="t4">Organização do orçamento mensal antes de aceitar proposta de acordo</title>
+  <desc id="d4">Diagrama educativo hipotético mostrando a divisão de uma renda líquida de R$ 2.800,00 em despesas essenciais de R$ 2.150,00, folga de imprevistos de R$ 195,00 (30% do saldo livre de R$ 650,00) e margem ilustrativa de até R$ 455,00 para parcelas.</desc>
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1a30"/>
+      <stop offset="100%" stop-color="#16345e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bg4)"/>
+
+  <text x="48" y="52" fill="#91b4ff" font-family="monospace" font-size="13" font-weight="700" letter-spacing="2">EXEMPLO HIPOTÉTICO · ORÇAMENTO ANTES DO ACORDO</text>
+  <text x="48" y="84" fill="#ffffff" font-family="sans-serif" font-size="25" font-weight="700">Descubra quanto cabe no mês antes de assinar</text>
+
+  <!-- Main Stacked Bar -->
+  <rect x="48" y="122" width="704" height="72" rx="12" fill="#0f2745" stroke="#2f6fed" stroke-width="1.4"/>
+  <text x="68" y="146" fill="#d7e0ee" font-family="sans-serif" font-size="13" font-weight="600">Renda líquida mensal (hipotética): R$ 2.800,00</text>
+  <rect x="68" y="158" width="664" height="22" rx="11" fill="#16345e"/>
+  <!-- Essenciais ~76.8% -> 510px -->
+  <rect x="68" y="158" width="510" height="22" rx="11" fill="#2f6fed"/>
+  <!-- Reserva ~7.0% -> 46px -->
+  <rect x="578" y="158" width="46" height="22" fill="#f59e0b"/>
+  <!-- Margem ~16.2% -> 108px -->
+  <rect x="624" y="158" width="108" height="22" rx="11" fill="#1fae6f"/>
+
+  <!-- 3 Breakdown Cards -->
+  <rect x="48" y="218" width="222" height="134" rx="12" fill="#0f2745" stroke="#2f6fed" stroke-width="1.5"/>
+  <circle cx="72" cy="244" r="7" fill="#2f6fed"/>
+  <text x="88" y="249" fill="#91b4ff" font-family="monospace" font-size="11" font-weight="700">1. ESSENCIAIS</text>
+  <text x="66" y="286" fill="#ffffff" font-family="monospace" font-size="24" font-weight="700">R$ 2.150,00</text>
+  <text x="66" y="312" fill="#c4cedd" font-family="sans-serif" font-size="12">Moradia, alimentação,</text>
+  <text x="66" y="330" fill="#c4cedd" font-family="sans-serif" font-size="12">transporte, água, luz, saúde</text>
+
+  <rect x="289" y="218" width="222" height="134" rx="12" fill="#0f2745" stroke="#f59e0b" stroke-width="1.5"/>
+  <circle cx="313" cy="244" r="7" fill="#f59e0b"/>
+  <text x="329" y="249" fill="#fbd38d" font-family="monospace" font-size="11" font-weight="700">2. FOLGA / IMPREVISTOS</text>
+  <text x="307" y="286" fill="#ffffff" font-family="monospace" font-size="24" font-weight="700">R$ 195,00</text>
+  <text x="307" y="312" fill="#c4cedd" font-family="sans-serif" font-size="12">30% do saldo livre (R$ 650)</text>
+  <text x="307" y="330" fill="#c4cedd" font-family="sans-serif" font-size="12">para meses apertados</text>
+
+  <rect x="530" y="218" width="222" height="134" rx="12" fill="#0f2745" stroke="#1fae6f" stroke-width="1.8"/>
+  <circle cx="554" cy="244" r="7" fill="#1fae6f"/>
+  <text x="570" y="249" fill="#34d399" font-family="monospace" font-size="11" font-weight="700">3. MARGEM P/ ACORDO</text>
+  <text x="548" y="286" fill="#ffffff" font-family="monospace" font-size="24" font-weight="700">R$ 455,00</text>
+  <text x="548" y="312" fill="#c4cedd" font-family="sans-serif" font-size="12">Teto ilustrativo para</text>
+  <text x="548" y="330" fill="#c4cedd" font-family="sans-serif" font-size="12">parcelas mensais no mês</text>
+
+  <text x="48" y="388" fill="#9fb2cc" font-family="sans-serif" font-size="12">Números fictícios para fins educativos. Baseado em princípios de orçamento do Banco Central e preservação do mínimo existencial.</text>
+</svg>
