@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Política de Privacidade — Guia do Nome Limpo</title>
 <meta name="description" content="Política de Privacidade do Guia do Nome Limpo: funcionamento estático sem coleta direta de dados pessoais, execução local de calculadoras e transparência sobre serviços de terceiros.">
-<link rel="canonical" href="https://guiadonomelimpo.com.br/politica-de-privacidade.html">
+<link rel="canonical" href="https://guiadonomelimpo.com.br/politica-de-privacidade">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Política de Privacidade — Guia do Nome Limpo">
 <meta property="og:description" content="Entenda o comportamento efetivo do site em relação à privacidade, ausência de formulários de coleta e regras sobre links externos.">
-<meta property="og:url" content="https://guiadonomelimpo.com.br/politica-de-privacidade.html">
+<meta property="og:url" content="https://guiadonomelimpo.com.br/politica-de-privacidade">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -22,31 +22,31 @@
   <!-- ============ HEADER ============ -->
   <header class="site" id="topo">
     <div class="header-inner wrap">
-      <a href="index.html" class="logo">
+      <a href="/" class="logo">
         <svg class="mark" viewBox="0 0 34 34" fill="none" aria-hidden="true"><circle cx="17" cy="17" r="15.5" stroke="#2f6fed" stroke-width="2"/><path d="M9 17.5L14.2 22.5L25 11" stroke="#1fae6f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span>Guia do Nome Limpo<small>Crédito, orçamento &amp; renegociação</small></span>
       </a>
 
       <nav class="primary" id="primaryNav" aria-label="Navegação principal">
         <ul>
-          <li><a href="guias-de-renegociacao.html">Guias de Renegociação</a></li>
-          <li><a href="entender-score.html">Entender Score</a></li>
-          <li><a href="calculadoras.html">Calculadoras</a></li>
+          <li><a href="/guias-de-renegociacao">Guias de Renegociação</a></li>
+          <li><a href="/entender-score">Entender Score</a></li>
+          <li><a href="/calculadoras">Calculadoras</a></li>
           <li class="has-dropdown">
             <button type="button" class="dropdown-toggle" aria-expanded="false">Artigos <span aria-hidden="true">▾</span></button>
             <ul class="dropdown-menu">
-              <li><a href="todos-os-artigos.html">Todos os Artigos</a></li>
-              <li><a href="organizacao-financeira.html">Organização Financeira</a></li>
-              <li><a href="renda-extra.html">Renda Extra</a></li>
-              <li><a href="carreira-cursos.html">Carreira &amp; Cursos</a></li>
-              <li><a href="sobre.html">Sobre o Guia</a></li>
+              <li><a href="/todos-os-artigos">Todos os Artigos</a></li>
+              <li><a href="/organizacao-financeira">Organização Financeira</a></li>
+              <li><a href="/renda-extra">Renda Extra</a></li>
+              <li><a href="/carreira-cursos">Carreira &amp; Cursos</a></li>
+              <li><a href="/sobre">Sobre o Guia</a></li>
             </ul>
           </li>
         </ul>
       </nav>
 
       <div class="header-cta">
-        <a href="calculadoras.html" class="btn btn-primary">Simular Acordo</a>
+        <a href="/calculadoras" class="btn btn-primary">Simular Acordo</a>
         <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="primaryNav">
           <span></span><span></span><span></span>
         </button>
@@ -100,6 +100,7 @@
             <p>Atualmente, o portal <strong>não coleta nem armazena diretamente dados pessoais</strong> dos visitantes em banco de dados próprio.</p>
             <ul>
               <li><strong>Calculadoras financeiras:</strong> todos os valores numéricos digitados na calculadora de desconto, no comparador à vista versus parcelado e na calculadora de margem mensal são processados <strong>exclusivamente no navegador do visitante</strong> (JavaScript local) e desaparecem ao recarregar ou fechar a página.</li>
+              <li><strong>Meu Controle Financeiro:</strong> o cadastro de dívidas, orçamento e histórico de pagamentos fica no armazenamento local do navegador. Os valores inseridos não são enviados pelo gestor a servidores e não são associados a uma conta. Não informe CPF, senhas ou dados bancários. Apagar o armazenamento do navegador, usar navegação privada ou trocar de aparelho pode eliminar esses registros. É possível baixar, restaurar e apagar os dados localmente; proteja os arquivos de backup, pois contêm os valores informados.</li>
               <li><strong>Ausência de captação de leads:</strong> não mantemos formulários de contato, caixas de assinatura ou questionários que enviem dados pessoais a servidores.</li>
             </ul>
           </section>
@@ -109,9 +110,9 @@
             <p>O portal funciona como site estático com as seguintes características técnicas:</p>
             <ul>
               <li><strong>Cookies próprios:</strong> o site não grava cookies próprios de rastreamento, sessão ou perfilamento no navegador.</li>
-              <li><strong>Analytics:</strong> não há scripts de análise de tráfego (como Google Analytics ou pixels de rastreamento) instalados nas páginas.</li>
+              <li><strong>Analytics:</strong> a Cloudflare, responsável pela entrega do site, pode inserir automaticamente um script de medição de desempenho e visitas. Segundo a <a class="inline-link" href="https://developers.cloudflare.com/web-analytics/get-started/rum-beacon/" target="_blank" rel="noopener noreferrer">documentação da Cloudflare</a>, esse recurso não grava cookies nem acessa o armazenamento local do navegador; o endereço IP recebido na conexão é descartado pelo serviço de medição. O gestor financeiro está excluído da medição RUM da Cloudflare e utiliza uma política de segurança que bloqueia conexões de rede iniciadas por scripts. Não usamos Google Analytics nem pixels publicitários.</li>
               <li><strong>Hospedagem web:</strong> as páginas estáticas são servidas por provedor de hospedagem web, que pode registrar logs técnicos padrão de acesso (como endereço IP, data/hora, navegador e recurso requisitado) para operação, segurança e disponibilidade do serviço, conforme a política do próprio provedor.</li>
-              <li><strong>Google Fonts:</strong> a tipografia das páginas é carregada diretamente dos servidores do Google Fonts (<code>fonts.googleapis.com</code> e <code>fonts.gstatic.com</code>). Ao abrir uma página, o navegador do visitante realiza requisições a esses servidores — o que transmite dados técnicos padrão da conexão (como endereço IP e cabeçalhos HTTP) ao Google, sujeitos à <a class="inline-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a>.</li>
+              <li><strong>Google Fonts:</strong> a tipografia das páginas, exceto a do gestor financeiro, é carregada diretamente dos servidores do Google Fonts (<code>fonts.googleapis.com</code> e <code>fonts.gstatic.com</code>). Ao abrir uma página, o navegador do visitante realiza requisições a esses servidores — o que transmite dados técnicos padrão da conexão (como endereço IP e cabeçalhos HTTP) ao Google, sujeitos à <a class="inline-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a>.</li>
             </ul>
           </section>
 
@@ -138,7 +139,7 @@
           <section id="contato">
             <h2><span class="num">08</span>Ausência de atendimento e canais oficiais</h2>
             <p>O <strong>Guia do Nome Limpo</strong> é um portal estático exclusivamente educativo e <strong>não oferece atendimento individual</strong> — não disponibilizamos canal de suporte por e-mail, formulário, telefone ou WhatsApp, nem recebemos documentos, dados pessoais ou pedidos de renegociação.</p>
-            <p>Para consultar CPF, tratar de dívidas, negociar acordos, conferir boletos ou registrar reclamações, utilize exclusivamente os canais oficiais do próprio credor ou os serviços gratuitos reconhecidos: <a class="inline-link" href="https://www.bcb.gov.br/meubc/relatorioemprestimofinanciamento/" target="_blank" rel="noopener noreferrer">Registrato / SCR do Banco Central</a>, <a class="inline-link" href="https://www.consumidor.gov.br" target="_blank" rel="noopener noreferrer">Consumidor.gov.br</a>, Procon, Defensoria Pública e os portais oficiais dos birôs de crédito (<a class="inline-link" href="https://www.serasa.com.br" target="_blank" rel="noopener noreferrer">Serasa</a>, <a class="inline-link" href="https://www.spcbrasil.org.br" target="_blank" rel="noopener noreferrer">SPC Brasil</a> e <a class="inline-link" href="https://www.consumidorpositivo.com.br" target="_blank" rel="noopener noreferrer">Consumidor Positivo</a>). Consulte também <a class="inline-link" href="sobre.html#contato">Sobre o Guia</a>.</p>
+            <p>Para consultar CPF, tratar de dívidas, negociar acordos, conferir boletos ou registrar reclamações, utilize exclusivamente os canais oficiais do próprio credor ou os serviços gratuitos reconhecidos: <a class="inline-link" href="https://www.bcb.gov.br/meubc/relatorioemprestimofinanciamento/" target="_blank" rel="noopener noreferrer">Registrato / SCR do Banco Central</a>, <a class="inline-link" href="https://www.consumidor.gov.br" target="_blank" rel="noopener noreferrer">Consumidor.gov.br</a>, Procon, Defensoria Pública e os portais oficiais dos birôs de crédito (<a class="inline-link" href="https://www.serasa.com.br" target="_blank" rel="noopener noreferrer">Serasa</a>, <a class="inline-link" href="https://www.spcbrasil.org.br" target="_blank" rel="noopener noreferrer">SPC Brasil</a> e <a class="inline-link" href="https://www.consumidorpositivo.com.br" target="_blank" rel="noopener noreferrer">Consumidor Positivo</a>). Consulte também <a class="inline-link" href="/sobre#contato">Sobre o Guia</a>.</p>
           </section>
 
         </article>
@@ -152,7 +153,7 @@
     <div class="wrap">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="index.html" class="logo">
+          <a href="/" class="logo">
             <svg class="mark" viewBox="0 0 34 34" fill="none" aria-hidden="true"><circle cx="17" cy="17" r="15.5" stroke="#5b8fff" stroke-width="2"/><path d="M9 17.5L14.2 22.5L25 11" stroke="#1fae6f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <span>Guia do Nome Limpo</span>
           </a>
@@ -161,35 +162,36 @@
         <div class="footer-col">
           <h5>Conteúdo</h5>
           <ul>
-            <li><a href="todos-os-artigos.html">Todos os Artigos</a></li>
-            <li><a href="guias-de-renegociacao.html">Guias de Renegociação</a></li>
-            <li><a href="organizacao-financeira.html">Organização Financeira</a></li>
-            <li><a href="entender-score.html">Entender Score</a></li>
+            <li><a href="/todos-os-artigos">Todos os Artigos</a></li>
+            <li><a href="/guias-de-renegociacao">Guias de Renegociação</a></li>
+            <li><a href="/organizacao-financeira">Organização Financeira</a></li>
+            <li><a href="/entender-score">Entender Score</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h5>Ferramentas &amp; Temas</h5>
           <ul>
-            <li><a href="calculadoras.html">Calculadoras Financeiras</a></li>
-            <li><a href="renda-extra.html">Renda Extra</a></li>
-            <li><a href="carreira-cursos.html">Carreira &amp; Cursos</a></li>
+            <li><a href="/calculadoras">Calculadoras Financeiras</a></li>
+            <li><a href="/gestor-financeiro">Meu Controle Financeiro</a></li>
+            <li><a href="/renda-extra">Renda Extra</a></li>
+            <li><a href="/carreira-cursos">Carreira &amp; Cursos</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h5>Institucional</h5>
           <ul>
-            <li><a href="sobre.html">Sobre o Guia</a></li>
-            <li><a href="termos-de-uso.html">Termos de Uso</a></li>
-            <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+            <li><a href="/sobre">Sobre o Guia</a></li>
+            <li><a href="/termos-de-uso">Termos de Uso</a></li>
+            <li><a href="/politica-de-privacidade">Política de Privacidade</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span>© 2026 Guia do Nome Limpo — Conteúdo exclusivamente educativo e informativo.</span>
         <div class="legal-links">
-          <a href="sobre.html">Sobre</a>
-          <a href="termos-de-uso.html">Termos de Uso</a>
-          <a href="politica-de-privacidade.html">Política de Privacidade</a>
+          <a href="/sobre">Sobre</a>
+          <a href="/termos-de-uso">Termos de Uso</a>
+          <a href="/politica-de-privacidade">Política de Privacidade</a>
         </div>
       </div>
     </div>

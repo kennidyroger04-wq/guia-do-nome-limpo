@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Gestor de dívidas e orçamento gratuito | Guia do Nome Limpo</title>
+<meta name="description" content="Organize suas dívidas, parcelas e orçamento mensal em um painel gratuito. Salve seus dados apenas neste navegador e acompanhe os pagamentos.">
+<link rel="canonical" href="https://guiadonomelimpo.com.br/gestor-financeiro">
+<link rel="stylesheet" href="/assets/css/gestor-financeiro.css">
+<script defer src="/assets/js/gestor-financeiro.js"></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="shell top-inner"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">✓</span> Guia do Nome Limpo</a><a class="back" href="/calculadoras">Calculadoras</a></div></header>
+<main class="shell" id="conteudo">
+  <section class="hero">
+    <div><span class="eyebrow">FERRAMENTA GRATUITA · SEM LOGIN</span><h1>Meu controle financeiro</h1><p>Organize o que você deve, planeje o mês e acompanhe seu progresso, sem enviar seus valores ao portal.</p></div>
+    <div class="privacy"><strong>🔒 Seus dados ficam aqui</strong><p>Guardados neste navegador. Use apelidos, não informe CPF, senhas ou números de contas. Apagar os dados do navegador ou trocar de aparelho pode apagar seu controle. Faça backups.</p></div>
+  </section>
+  <nav class="tabs" aria-label="Seções do gestor"><a href="#resumo">Resumo</a><a href="#dividas">Dívidas</a><a href="#orcamento">Orçamento</a><a href="#pagamentos">Pagamentos</a></nav>
+  <p id="storage-status" class="status" role="status" aria-live="polite">Carregando controle local...</p>
+  <section id="resumo" class="section">
+    <div class="section-head"><div><span class="eyebrow">VISÃO GERAL</span><h2>Seu mês em números</h2></div><label for="month">Mês de referência <input type="month" id="month" max="9999-12"></label></div>
+    <div class="metrics">
+      <article class="metric"><span>Saldo das dívidas informado</span><strong id="total-debt">R$ 0,00</strong><small>Somente dívidas em aberto</small></article>
+      <article class="metric"><span>Parcelas planejadas no mês</span><strong id="total-installments">R$ 0,00</strong><small id="installment-count">0 vencimentos cadastrados</small></article>
+      <article class="metric"><span>Pagamentos registrados no mês</span><strong id="total-payments">R$ 0,00</strong><small>Histórico informado por você</small></article>
+      <article class="metric"><span>Saldo previsto do orçamento</span><strong id="budget-balance">Não preenchido</strong><small>Renda menos despesas, reserva e parcelas</small></article>
+    </div>
+    <div class="notice" id="budget-alert" aria-live="polite">Preencha a renda e gastos do mês para acompanhar o saldo previsto.</div>
+    <article class="card"><h3>Próximos vencimentos</h3><p class="muted">Organize seus compromissos por data. Atualize o vencimento conforme seu acordo oficial.</p><div id="due-list" class="due-list"></div></article>
+  </section>
+  <section id="dividas" class="section">
+    <div class="section-head"><div><span class="eyebrow">ACOMPANHAMENTO</span><h2>Minhas dívidas</h2></div><button type="button" id="new-debt" class="button primary">+ Nova dívida</button></div>
+    <p class="muted">Registre o saldo confirmado pelo credor e a próxima parcela. O saldo não é reduzido automaticamente por pagamentos, porque juros e encargos podem alterar o valor real.</p>
+    <form id="debt-form" class="card form-card" hidden novalidate>
+      <h3 id="debt-form-title">Cadastrar dívida</h3>
+      <div class="form-grid">
+        <label>Apelido da dívida<input id="debt-name" type="text" maxlength="80" placeholder="Ex.: Cartão A" autocomplete="off" required></label>
+        <label>Saldo atual (R$)<input id="debt-balance" type="text" inputmode="decimal" autocomplete="off" placeholder="Ex.: 1.500,00" required></label>
+        <label>Próxima parcela prevista (R$)<input id="debt-installment" type="text" inputmode="decimal" autocomplete="off" placeholder="Ex.: 150,00"></label>
+        <label>Próximo vencimento (opcional)<input id="debt-due" type="date"></label>
+      </div>
+      <div class="form-actions"><button class="button primary" type="submit">Salvar dívida</button><button type="button" id="cancel-debt" class="button secondary">Cancelar</button></div>
+      <p id="debt-error" class="error" role="alert"></p>
+    </form>
+    <div id="debt-list" class="debt-list" aria-live="polite"></div>
+  </section>
+  <section id="orcamento" class="section">
+    <div class="section-head"><div><span class="eyebrow">PLANEJAMENTO</span><h2>Orçamento mensal</h2></div></div>
+    <form id="budget-form" class="card form-card" novalidate>
+      <p>Planeje os gastos do mês selecionado. Não inclua parcelas de dívidas nas despesas abaixo, pois são somadas separadamente.</p>
+      <div class="form-grid">
+        <label>Renda líquida do mês (R$)<input id="budget-income" type="text" inputmode="decimal" placeholder="0,00" autocomplete="off" required></label>
+        <label>Despesas essenciais (R$)<input id="budget-essential" type="text" inputmode="decimal" placeholder="Moradia, contas, alimentação" autocomplete="off" required></label>
+        <label>Outras despesas (R$)<input id="budget-other" type="text" inputmode="decimal" placeholder="0,00" autocomplete="off"></label>
+        <label>Reserva para imprevistos (R$)<input id="budget-reserve" type="text" inputmode="decimal" placeholder="0,00" autocomplete="off"></label>
+      </div>
+      <div class="form-actions"><button type="submit" class="button primary">Salvar orçamento</button></div><p id="budget-error" class="error" role="alert"></p>
+      <div id="budget-detail" class="budget-detail" aria-live="polite"></div>
+    </form>
+  </section>
+  <section id="pagamentos" class="section">
+    <div class="section-head"><div><span class="eyebrow">HISTÓRICO</span><h2>Pagamentos registrados</h2></div></div>
+    <form id="payment-form" class="card form-card" novalidate>
+      <div class="form-grid">
+        <label>Dívida<select id="payment-debt" required></select></label>
+        <label>Valor pago (R$)<input id="payment-amount" type="text" inputmode="decimal" autocomplete="off" required placeholder="0,00"></label>
+        <label>Data do pagamento<input id="payment-date" type="date" required></label>
+      </div>
+      <button type="submit" class="button primary">Registrar pagamento</button><p id="payment-error" class="error" role="alert"></p>
+      <p class="muted">Registro pessoal: não faz pagamentos, não confirma compensação nem altera o saldo oficial da dívida.</p>
+    </form>
+    <div class="card"><h3>Histórico do mês</h3><div id="payment-list"></div></div>
+  </section>
+  <section class="section card">
+    <h2>Backup dos seus dados</h2><p>O arquivo exportado contém as informações do seu controle. Guarde-o em local privado. Importar um backup substitui o controle atual, após sua confirmação.</p>
+    <div class="form-actions"><button type="button" id="export" class="button secondary">Baixar backup JSON</button><button type="button" id="import" class="button secondary">Restaurar backup</button><input id="backup-file" type="file" accept=".json,application/json" hidden><button type="button" id="reset" class="button danger">Apagar controle</button></div>
+    <p class="error" role="alert" id="backup-error"></p>
+  </section>
+  <aside class="card learning"><h2>Entenda antes de negociar</h2><p>Use o controle para organizar informações, não como recomendação financeira individual. Consulte o contrato e os canais oficiais antes de fechar um acordo.</p><div class="links"><a href="/organizar-orcamento-antes-de-aceitar-proposta">Como organizar o orçamento</a><a href="/comparar-custo-total-a-vista-versus-parcelado">Compare propostas à vista e parceladas</a><a href="/conferir-boleto-pix-e-canais-oficiais">Confira boletos e Pix</a><a href="/calculadoras">Outras calculadoras gratuitas</a></div></aside>
+</main>
+<footer class="shell footer"><a href="/">Guia do Nome Limpo</a><a href="/politica-de-privacidade">Privacidade</a><a href="/termos-de-uso">Termos de uso</a></footer>
+</body>
+</html>

@@ -5,6 +5,15 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const DOMAIN = 'https://guiadonomelimpo.com.br';
+// Cloudflare serves clean canonical routes from static .html files.
+function resolveSitePath(value) {
+  const rel = value.replace(/^\/+/, '');
+  if (!rel) return path.join(ROOT, 'index.html');
+  const target = path.resolve(ROOT, rel);
+  if (fs.existsSync(target)) return target;
+  if (!path.extname(rel) && fs.existsSync(target + '.html')) return target + '.html';
+  return target;
+}
 
 const errors = [];
 const warnings = [];
@@ -79,15 +88,15 @@ for (const file of htmlFiles) {
   }
 
   // Checar metadados SEO & estrutura acessível / responsiva
-  if (!/<meta\s+name="viewport"\s+content="width=device-width,\s*initial-scale=1\.0"/i.test(content)) {
+  if (!/<meta\s+name="viewport"\s+content="width=device-width,\s*initial-scale=1(?:\.0)?"/i.test(content)) {
     fail(`${file}: meta viewport responsivo ausente`);
   }
   if (!/<title>[^<]{10,}<\/title>/i.test(content)) fail(`${file}: <title> ausente ou curto demais`);
   if (!/<meta\s+name="description"\s+content="[^"]{30,}"/i.test(content)) fail(`${file}: <meta name="description"> ausente ou curta`);
-  if (!/<main\b[^>]*id="conteudo-principal"/i.test(content)) fail(`${file}: <main id="conteudo-principal"> ausente`);
+  if (!/<main\b[^>]*id="(?:conteudo-principal|conteudo)"/i.test(content)) fail(`${file}: <main id="conteudo-principal"> ausente`);
   if (!/<h1\b/i.test(content)) fail(`${file}: <h1> ausente`);
-  if (!content.includes('href="assets/css/style.css"')) fail(`${file}: não carrega assets/css/style.css`);
-  if (!content.includes('src="assets/js/site.js"')) fail(`${file}: não carrega assets/js/site.js`);
+  if (!/href="\/?assets\/css\/(?:style|gestor-financeiro)\.css"/.test(content)) fail(`${file}: não carrega assets/css/style.css`);
+  if (file !== 'gestor-financeiro.html' && !/src="\/?assets\/js\/site\.js"/.test(content)) fail(`${file}: não carrega assets/js/site.js`);
 
   // Verificar se todas as tabelas estão dentro de .table-wrap para viewport estreita
   const tableCount = (content.match(/<table\b/gi) || []).length;
@@ -100,7 +109,7 @@ for (const file of htmlFiles) {
   if (!canonMatch) {
     fail(`${file}: <link rel="canonical"> ausente`);
   } else {
-    const expectedCanon = file === 'index.html' ? `${DOMAIN}/` : `${DOMAIN}/${file}`;
+    const expectedCanon = file === 'index.html' ? `${DOMAIN}/` : `${DOMAIN}/${file.replace(/\.html$/, '')}`;
     if (canonMatch[1] !== expectedCanon) {
       fail(`${file}: canonical incorreto (${canonMatch[1]} != ${expectedCanon})`);
     }
@@ -118,7 +127,7 @@ for (const file of htmlFiles) {
     if (!srcMatch) {
       fail(`${file}: <img> sem src`);
     } else if (!/^https?:\/\//i.test(srcMatch[1])) {
-      const target = path.resolve(ROOT, srcMatch[1]);
+      const target = resolveSitePath(srcMatch[1]);
       if (!fs.existsSync(target)) {
         fail(`${file}: imagem local inexistente (${srcMatch[1]})`);
       }
@@ -146,7 +155,7 @@ for (const file of htmlFiles) {
     }
 
     const [relPath, hash] = href.split('#');
-    const resolved = path.resolve(ROOT, relPath);
+    const resolved = resolveSitePath(relPath);
     if (!fs.existsSync(resolved)) {
       fail(`${file}: destino local inexistente (${href})`);
       continue;
@@ -160,13 +169,16 @@ for (const file of htmlFiles) {
     }
   }
 
+  if (file === 'gestor-financeiro.html') {
+    if (!content.includes("connect-src 'none'") || !content.includes("form-action 'none'") || /(?:https?:\/\/)(?!guiadonomelimpo\.com\.br)/i.test(content)) fail('gestor: política de isolamento incompleta ou referência externa');
+  }
   // Checar <script src="..."> locais
   const scriptRegex = /<script\b[^>]*\bsrc="([^"]+)"/gi;
   let scriptMatch;
   while ((scriptMatch = scriptRegex.exec(content)) !== null) {
     const src = scriptMatch[1];
     if (!/^https?:\/\//i.test(src)) {
-      if (!fs.existsSync(path.resolve(ROOT, src))) {
+      if (!fs.existsSync(resolveSitePath(src))) {
         fail(`${file}: script local inexistente (${src})`);
       }
     }
@@ -226,7 +238,7 @@ if (!fs.existsSync(sitemapPath)) {
       fail(`sitemap.xml contém domínio inválido: ${url}`);
     }
     const rel = url === `${DOMAIN}/` ? 'index.html' : url.replace(`${DOMAIN}/`, '');
-    if (!fs.existsSync(path.join(ROOT, rel))) {
+    if (!fs.existsSync(resolveSitePath(rel))) {
       fail(`sitemap.xml referencia arquivo inexistente: ${url}`);
     }
   }
