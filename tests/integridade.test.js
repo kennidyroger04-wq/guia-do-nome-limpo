@@ -202,7 +202,8 @@ for (const svg of svgFiles) {
 
 // 5. Validar ausência de ads.txt fictício e de HTML incompleto em docs/
 if (fs.existsSync(path.join(ROOT, 'ads.txt'))) {
-  fail('ads.txt não deve existir sem ID de editor real confirmado pelo Google AdSense.');
+  const line = fs.readFileSync(path.join(ROOT, 'ads.txt'), 'utf8').trim();
+  if (line !== 'google.com, pub-6681301248838053, DIRECT, f08c47fec0942fa0') fail('ads.txt não coincide com o registro oficial da conta AdSense.');
 }
 const docsDir = path.join(ROOT, 'docs');
 if (fs.existsSync(docsDir)) {
