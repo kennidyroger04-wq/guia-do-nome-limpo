@@ -23,8 +23,13 @@ function fail(msg) {
 }
 
 // 1. Listar todos os HTMLs da raiz do site
+const verificationFile = 'google462f216bbce7f548.html';
+const verificationPath = path.join(ROOT, verificationFile);
+if (!fs.existsSync(verificationPath) || fs.readFileSync(verificationPath, 'utf8').trim() !== `google-site-verification: ${verificationFile}`) {
+  fail('Arquivo oficial de verificação Google ausente ou alterado.');
+}
 const htmlFiles = fs.readdirSync(ROOT)
-  .filter((f) => f.endsWith('.html'))
+  .filter((f) => f.endsWith('.html') && f !== verificationFile)
   .sort();
 
 if (htmlFiles.length === 0) {
@@ -235,6 +240,7 @@ if (!fs.existsSync(sitemapPath)) {
   while ((locMatch = locRegex.exec(sitemap)) !== null) {
     const url = locMatch[1].trim();
     sitemapUrls.add(url);
+    if (url === `${DOMAIN}/${verificationFile}` || url === `${DOMAIN}/${verificationFile.replace(/\.html$/, '')}`) fail('Arquivo técnico de verificação Google não deve estar no sitemap.');
     if (!url.startsWith(DOMAIN)) {
       fail(`sitemap.xml contém domínio inválido: ${url}`);
     }
