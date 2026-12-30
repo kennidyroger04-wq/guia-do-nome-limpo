@@ -238,10 +238,12 @@
           var okTermo = !termo || texto.indexOf(termo) !== -1;
           var mostrar = okCat && okTermo;
           card.hidden = !mostrar;
+          card.style.display = mostrar ? '' : 'none';
           if (mostrar) visiveis += 1;
         });
 
         emptyState.hidden = visiveis > 0;
+        emptyState.style.display = visiveis > 0 ? 'none' : '';
         resultsCount.textContent = visiveis === 1
           ? 'Exibindo 1 guia publicado'
           : 'Exibindo ' + visiveis + ' guias publicados';
