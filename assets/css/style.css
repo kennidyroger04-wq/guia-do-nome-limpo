@@ -403,6 +403,8 @@ nav.primary a[aria-current="page"]{font-weight:600;}
   flex-direction:column;
   transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
 }
+/* Preserve the native hidden state when catalog filtering meets display:flex. */
+#articlesContainer .card[hidden], #emptyState[hidden]{display:none!important;}
 .card:hover{
   transform:translateY(-3px);
   box-shadow:0 14px 30px rgba(10,26,48,.09);
