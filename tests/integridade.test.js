@@ -175,7 +175,7 @@ for (const file of htmlFiles) {
   }
 
   if (file === 'gestor-financeiro.html') {
-    if (!content.includes("connect-src 'none'") || !content.includes("form-action 'none'") || /(?:https?:\/\/)(?!guiadonomelimpo\.com\.br)/i.test(content)) fail('gestor: política de isolamento incompleta ou referência externa');
+    if (!content.includes("connect-src 'none'") || !content.includes("form-action 'none'") || /(?:https?:\/\/)(?!(?:ferramentas\.)?guiadonomelimpo\.com\.br)/i.test(content)) fail('gestor: política de isolamento incompleta ou referência fora dos domínios oficiais');
   }
   // Checar <script src="..."> locais
   const scriptRegex = /<script\b[^>]*\bsrc="([^"]+)"/gi;

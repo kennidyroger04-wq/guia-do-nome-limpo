@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+<script src="/assets/js/ad-readiness.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
@@ -69,191 +70,7 @@
   </section>
 
   <!-- ============ MAIN CONTENT ============ -->
-  <main class="wrap section" id="conteudo-principal">
-    <div class="content-layout">
-
-      <div class="tools-stack">
-      <section class="tool-panel" aria-labelledby="gestor-titulo">
-        <div class="tool-panel-head"><div><span class="eyebrow">FERRAMENTA GRATUITA E PRIVADA</span><h2 id="gestor-titulo">Meu Controle Financeiro</h2><p>Cadastre suas dívidas, planeje as despesas do mês e acompanhe pagamentos. Seu progresso fica salvo neste navegador, sem cadastro ou envio dos valores ao servidor.</p></div></div>
-        <a class="btn btn-primary" href="/gestor-financeiro">Abrir meu controle financeiro</a>
-      </section>
-
-        <!-- FERRAMENTA 1: Desconto à vista -->
-        <section class="tool-panel" id="desconto-a-vista" aria-labelledby="titulo-desconto">
-          <div class="tool-panel-head">
-            <div class="tool-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H4v18h16V3h-5M9 3v4h6V3M9 3a3 3 0 016 0"/></svg>
-            </div>
-            <div>
-              <h2 id="titulo-desconto">1. Calculadora de desconto à vista</h2>
-              <p>Confira quanto representa um percentual de desconto informado na proposta do credor e qual será o valor estimado para pagamento único.</p>
-            </div>
-          </div>
-
-          <div class="calc-grid-2">
-            <div class="calc-field">
-              <label for="valorDivida">Valor original da dívida (R$)</label>
-              <input type="text" inputmode="decimal" id="valorDivida" class="calc-input" value="3.200,00" placeholder="Ex.: 3.200,00" autocomplete="off">
-              <span class="calc-hint">Você pode digitar 3200, 3.200,00 ou R$ 3.200,50.</span>
-            </div>
-            <div class="calc-field">
-              <label for="desconto">Percentual de desconto informado (%)</label>
-              <input type="text" inputmode="decimal" id="desconto" class="calc-input" value="45" placeholder="Ex.: 45 ou 45,5" autocomplete="off">
-              <span class="calc-hint">Aceita valores de 0% até 100%.</span>
-            </div>
-          </div>
-
-          <div id="erroDesconto" class="calc-error" role="alert" aria-live="polite"></div>
-
-          <div class="calc-result" aria-live="polite">
-            <div class="calc-result-row">
-              <span class="label">Valor estimado para pagamento à vista</span>
-              <span class="value big" id="resultadoAcordo">R$ 1.760,00</span>
-            </div>
-            <div class="calc-result-row">
-              <span class="label">Economia simulada sobre o valor informado</span>
-              <span class="value" id="resultadoEconomia">R$ 1.440,00 (45%)</span>
-            </div>
-          </div>
-
-          <button type="button" id="btnCalcular" class="calc-cta">Recalcular desconto</button>
-          <p class="calc-note">Aviso: simulação meramente ilustrativa. O percentual efetivo depende exclusivamente da oferta formal de cada credor e pode incluir regras específicas no termo do acordo.</p>
-        </section>
-
-        <!-- FERRAMENTA 2: Comparador À Vista vs. Parcelado -->
-        <section class="tool-panel" id="comparador-parcelamento" aria-labelledby="titulo-comparador">
-          <div class="tool-panel-head">
-            <div class="tool-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-            </div>
-            <div>
-              <h2 id="titulo-comparador">2. Comparador: custo total à vista vs. parcelado</h2>
-              <p>Compare quanto você desembolsará ao final de um parcelamento (entrada + todas as parcelas) frente ao valor à vista da proposta.</p>
-            </div>
-          </div>
-
-          <div class="calc-grid-2">
-            <div class="calc-field">
-              <label for="compAVista">Valor da proposta à vista (R$)</label>
-              <input type="text" inputmode="decimal" id="compAVista" class="calc-input" value="1.100,00" placeholder="Ex.: 1.100,00" autocomplete="off">
-            </div>
-            <div class="calc-field">
-              <label for="compEntrada">Valor da entrada, se houver (R$)</label>
-              <input type="text" inputmode="decimal" id="compEntrada" class="calc-input" value="0,00" placeholder="Ex.: 0,00 ou 200,00" autocomplete="off">
-            </div>
-            <div class="calc-field">
-              <label for="compParcelas">Número de parcelas mensais</label>
-              <input type="text" inputmode="numeric" id="compParcelas" class="calc-input" value="12" placeholder="Ex.: 12" autocomplete="off">
-              <span class="calc-hint">Número inteiro entre 1 e 360.</span>
-            </div>
-            <div class="calc-field">
-              <label for="compValorParcela">Valor de cada parcela (R$)</label>
-              <input type="text" inputmode="decimal" id="compValorParcela" class="calc-input" value="145,00" placeholder="Ex.: 145,00" autocomplete="off">
-            </div>
-          </div>
-
-          <div id="erroComparador" class="calc-error" role="alert" aria-live="polite"></div>
-
-          <div class="calc-result warn" id="boxCompResultado" aria-live="polite">
-            <div class="calc-result-row">
-              <span class="label">Total desembolsado no parcelamento</span>
-              <span class="value big" id="compTotalParcelado">R$ 1.740,00</span>
-            </div>
-            <div class="calc-result-row">
-              <span class="label">Diferença frente à proposta à vista</span>
-              <span class="value" id="compDiferenca">+R$ 640,00 (+58,18%)</span>
-            </div>
-            <p class="calc-summary" id="compResumo">O parcelamento custa R$ 640,00 a mais (58,18%) do que a proposta à vista. Compare esse custo extra com a sua folga mensal.</p>
-          </div>
-
-          <button type="button" id="btnComparar" class="calc-cta">Atualizar comparação</button>
-          <p class="calc-note">Antes de contratar operações de crédito ou refinanciamentos abrangidos pela Resolução CMN nº 4.881/2020 em instituições financeiras, solicite o demonstrativo do <strong>Custo Efetivo Total (CET)</strong> (taxa percentual anual) e confira por escrito o total a pagar. Leia também: <a href="/comparar-custo-total-a-vista-versus-parcelado" style="color:var(--blue-500); text-decoration:underline; font-weight:600;">como comparar à vista e parcelado</a>.</p>
-        </section>
-
-        <!-- FERRAMENTA 3: Margem mensal antes de aceitar acordo -->
-        <section class="tool-panel" id="margem-mensal" aria-labelledby="titulo-margem">
-          <div class="tool-panel-head">
-            <div class="tool-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
-            </div>
-            <div>
-              <h2 id="titulo-margem">3. Calculadora de margem mensal para acordo</h2>
-              <p>Estime quanto sobra depois das despesas essenciais e de uma folga para imprevistos, evitando assumir parcelas que provoquem quebra de acordo.</p>
-            </div>
-          </div>
-
-          <div class="calc-grid-2">
-            <div class="calc-field">
-              <label for="margemRenda">Renda mensal líquida (R$)</label>
-              <input type="text" inputmode="decimal" id="margemRenda" class="calc-input" value="2.800,00" placeholder="Ex.: 2.800,00" autocomplete="off">
-              <span class="calc-hint">Valor que efetivamente entra na conta no mês.</span>
-            </div>
-            <div class="calc-field">
-              <label for="margemDespesas">Despesas essenciais mensais (R$)</label>
-              <input type="text" inputmode="decimal" id="margemDespesas" class="calc-input" value="2.150,00" placeholder="Ex.: 2.150,00" autocomplete="off">
-              <span class="calc-hint">Moradia, alimentação, transporte, água, luz, saúde.</span>
-            </div>
-          </div>
-
-          <div class="calc-field">
-            <label for="margemReserva">Folga para imprevistos sobre o saldo livre (%)</label>
-            <input type="text" inputmode="decimal" id="margemReserva" class="calc-input" value="30" placeholder="Ex.: 20 ou 30" autocomplete="off">
-            <span class="calc-hint">Percentual entre 0% e 50% guardado como margem de segurança do saldo restante.</span>
-          </div>
-
-          <div id="erroMargem" class="calc-error" role="alert" aria-live="polite"></div>
-
-          <div class="calc-result" id="boxMargemResultado" aria-live="polite">
-            <div class="calc-result-row">
-              <span class="label">Saldo após despesas essenciais</span>
-              <span class="value" id="margemSaldoLivre">R$ 650,00</span>
-            </div>
-            <div class="calc-result-row">
-              <span class="label">Folga separada para imprevistos</span>
-              <span class="value" id="margemReservaValor">R$ 195,00</span>
-            </div>
-            <div class="calc-result-row">
-              <span class="label">Teto ilustrativo para parcelas mensais</span>
-              <span class="value big" id="margemTetoAcordo">R$ 455,00</span>
-            </div>
-            <p class="calc-summary" id="margemResumo">Após despesas essenciais e uma folga de 30% sobre o saldo livre para imprevistos, o teto ilustrativo para parcelas mensais fica em R$ 455,00.</p>
-          </div>
-
-          <button type="button" id="btnCalcularMargem" class="calc-cta">Recalcular margem mensal</button>
-          <p class="calc-note">Cálculo meramente educativo para organização pessoal. Leia o guia completo: <a href="/organizar-orcamento-antes-de-aceitar-proposta" style="color:var(--blue-500); text-decoration:underline; font-weight:600;">como organizar o orçamento antes do acordo</a>.</p>
-        </section>
-
-      </div>
-
-      <!-- SIDEBAR -->
-      <aside class="sidebar" aria-label="Leitura recomendada e canais oficiais">
-        <div class="side-block">
-          <h4>Guias relacionados</h4>
-          <ul style="display:flex; flex-direction:column; gap:12px; font-size:.9rem;">
-            <li><a href="/comparar-custo-total-a-vista-versus-parcelado" style="color:var(--blue-500); font-weight:600; text-decoration:underline;">À vista ou parcelado: como comparar o custo total</a></li>
-            <li><a href="/organizar-orcamento-antes-de-aceitar-proposta" style="color:var(--blue-500); font-weight:600; text-decoration:underline;">Como organizar o orçamento antes de aceitar proposta</a></li>
-            <li><a href="/conferir-boleto-pix-e-canais-oficiais" style="color:var(--blue-500); font-weight:600; text-decoration:underline;">Como conferir boleto, PIX e canais oficiais</a></li>
-          </ul>
-        </div>
-
-        <div class="side-block dark">
-          <h4>Ferramentas oficiais do BC</h4>
-          <p>Para cálculos oficiais de taxas de juros e correção de valores, consulte também a ferramenta mantida pelo Banco Central:</p>
-          <div class="official-links">
-            <a href="https://www3.bcb.gov.br/CALCIDADAO/" target="_blank" rel="noopener noreferrer">
-              Calculadora do Cidadão (BCB)
-              <small>Simuladores oficiais do Banco Central do Brasil</small>
-            </a>
-            <a href="https://www.bcb.gov.br/meubc/relatorioemprestimofinanciamento/" target="_blank" rel="noopener noreferrer">
-              Registrato / SCR (BCB)
-              <small>Relatório gratuito de empréstimos e financiamentos</small>
-            </a>
-          </div>
-        </div>
-      </aside>
-
-    </div>
-  </main>
+<main class="wrap section" id="conteudo-principal"><p>As simulações agora acontecem em uma área separada, sem anúncios nem envio dos valores. Esta página explica cada ferramenta.</p><section class="tool-panel" id="desconto-a-vista"><div class="tool-panel-head"><div><h2>Calculadora de desconto à vista</h2><p>Informe a dívida e o percentual de desconto para comparar o valor final e a economia.</p></div></div><a class="btn btn-primary" rel="noreferrer" href="https://ferramentas.guiadonomelimpo.com.br/calculadoras#desconto-a-vista">Abrir simulação privada</a></section><section class="tool-panel" id="comparador-parcelamento"><div class="tool-panel-head"><div><h2>Comparador à vista ou parcelado</h2><p>Compare entrada, número e valor das parcelas ao valor à vista; confira o custo total e a diferença.</p></div></div><a class="btn btn-primary" rel="noreferrer" href="https://ferramentas.guiadonomelimpo.com.br/calculadoras#comparador-parcelamento">Abrir simulação privada</a></section><section class="tool-panel" id="margem-mensal"><div class="tool-panel-head"><div><h2>Calculadora de margem mensal</h2><p>Estime o valor disponível depois das despesas e da reserva para imprevistos. Não é uma oferta de crédito.</p></div></div><a class="btn btn-primary" rel="noreferrer" href="https://ferramentas.guiadonomelimpo.com.br/calculadoras#margem-mensal">Abrir simulação privada</a></section><p><a href="/ferramentas">Ver todas as ferramentas</a></p></main>
 
   <!-- ============ FOOTER ============ -->
   <footer class="site">
@@ -279,7 +96,7 @@
           <h5>Ferramentas &amp; Temas</h5>
           <ul>
             <li><a href="/calculadoras">Calculadoras Financeiras</a></li>
-            <li><a href="/gestor-financeiro">Meu Controle Financeiro</a></li>
+            <li><a href="/ferramentas">Ferramentas financeiras</a></li>
             <li><a href="/renda-extra">Renda Extra</a></li>
             <li><a href="/carreira-cursos">Carreira &amp; Cursos</a></li>
           </ul>
@@ -306,6 +123,5 @@
   </footer>
 
   <script src="assets/js/site.js"></script>
-  <script src="assets/js/calculadoras.js"></script>
 </body>
 </html>

@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+<script src="/assets/js/ad-readiness.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
@@ -45,7 +46,7 @@
         <ul>
           <li><a href="/guias-de-renegociacao">Guias de Renegociação</a></li>
           <li><a href="/entender-score">Entender Score</a></li>
-          <li><a href="/calculadoras">Calculadoras</a></li>
+          <li><a href="/ferramentas">Ferramentas</a></li>
           <li class="has-dropdown">
             <button type="button" class="dropdown-toggle" aria-expanded="false">Artigos <span aria-hidden="true">▾</span></button>
             <ul class="dropdown-menu">
@@ -127,8 +128,8 @@
   <!-- ============ MAIN CONTENT ============ -->
   <main class="wrap" id="conteudo-principal">
       <section class="tool-panel" aria-labelledby="gestor-titulo">
-        <div class="tool-panel-head"><div><span class="eyebrow">FERRAMENTA GRATUITA E PRIVADA</span><h2 id="gestor-titulo">Meu Controle Financeiro</h2><p>Cadastre suas dívidas, planeje as despesas do mês e acompanhe pagamentos. Seu progresso fica salvo neste navegador, sem cadastro ou envio dos valores ao servidor.</p></div></div>
-        <a class="btn btn-primary" href="/gestor-financeiro">Abrir meu controle financeiro</a>
+        <div class="tool-panel-head"><div><span class="eyebrow">FERRAMENTA GRATUITA E PRIVADA</span><h2 id="gestor-titulo">Ferramentas financeiras</h2><p>Organize dívidas, vencimentos, gastos e metas. Os registros ficam no navegador da área privada, sem cadastro ou envio dos valores.</p></div></div>
+        <a class="btn btn-primary" href="/ferramentas">Abrir ferramentas financeiras</a>
       </section>
 
     <section class="section" id="artigos">
@@ -211,33 +212,7 @@
               Calculadora de desconto à vista
             </h4>
 
-            <div class="calc-field">
-              <label for="valorDivida">Valor original da dívida (R$)</label>
-              <input type="text" inputmode="decimal" id="valorDivida" class="calc-input" placeholder="3.200,00" value="3.200,00" autocomplete="off">
-              <span class="calc-hint">Aceita formato brasileiro, ex.: 3.200,50 ou 1500.</span>
-            </div>
-
-            <div class="calc-field">
-              <label for="desconto">Desconto informado na proposta (%)</label>
-              <input type="text" inputmode="decimal" id="desconto" class="calc-input" placeholder="45" value="45" autocomplete="off">
-              <span class="calc-hint">Informe um percentual entre 0% e 100%.</span>
-            </div>
-
-            <div id="erroDesconto" class="calc-error" role="alert" aria-live="polite"></div>
-
-            <div class="calc-result" aria-live="polite">
-              <div class="calc-result-row">
-                <span class="label">Valor estimado à vista</span>
-                <span class="value big" id="resultadoAcordo">R$ 1.760,00</span>
-              </div>
-              <div class="calc-result-row">
-                <span class="label">Abatimento simulado</span>
-                <span class="value" id="resultadoEconomia">R$ 1.440,00 (45%)</span>
-              </div>
-            </div>
-
-            <button type="button" id="btnCalcular" class="calc-cta">Recalcular simulação</button>
-            <p class="calc-note">Simulação ilustrativa executada localmente no seu navegador. Não representa oferta real nem garantia de desconto. <a href="/calculadoras" style="color:var(--blue-500); text-decoration:underline; font-weight:600;">Ver mais calculadoras</a>.</p>
+            <p>Exemplo: numa dívida hipotética de R$ 3.200 com desconto de 45%, o acordo fica em R$ 1.760.</p><a href="/calculadoras#desconto-a-vista" class="calc-cta">Abrir calculadora privada</a>
           </div>
 
           <!-- CANAIS OFICIAIS -->
@@ -311,7 +286,7 @@
           <h5>Ferramentas &amp; Temas</h5>
           <ul>
             <li><a href="/calculadoras">Calculadoras Financeiras</a></li>
-            <li><a href="/gestor-financeiro">Meu Controle Financeiro</a></li>
+            <li><a href="/ferramentas">Ferramentas financeiras</a></li>
             <li><a href="/renda-extra">Renda Extra</a></li>
             <li><a href="/carreira-cursos">Carreira &amp; Cursos</a></li>
           </ul>
@@ -340,6 +315,5 @@
   </footer>
 
   <script src="assets/js/site.js"></script>
-  <script src="assets/js/calculadoras.js"></script>
 </body>
 </html>

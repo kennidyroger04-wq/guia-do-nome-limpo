@@ -1,0 +1,8 @@
+{
+  "name": "guia-do-nome-limpo-ferramentas",
+  "compatibility_date": "2026-12-26",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{"pattern":"ferramentas.guiadonomelimpo.com.br","custom_domain":true}],
+  "assets": {"directory":"./public","html_handling":"auto-trailing-slash","not_found_handling":"none"}
+}
